@@ -41,9 +41,9 @@ No UI framework — the DOM is rendered from plain HTML template strings and wir
 ## Analytics
 
 - Umami tracker loads only in production builds with `VITE_UMAMI_WEBSITE_ID` set.
-- The default script host is Umami Cloud (`https://cloud.umami.is/script.js`); `VITE_UMAMI_SCRIPT_HOST` overrides it, e.g. for a self-hosted instance.
+- `VITE_UMAMI_SCRIPT_HOST` is set to `https://umami.maazsurti.com/script.js` (self-hosted); the default without it is Umami Cloud (`https://cloud.umami.is/script.js`).
 - Tracking is anonymous and cookieless, so the site needs no consent banner.
-- The session-replay/heatmap recorder script is not loaded.
+- The session-replay/heatmap recorder (`/recorder.js` on the same origin) loads beside the tracker; replay and heatmap collection are enabled in Umami at a 15% sample rate with inputs masked.
 
 ## Notes
 
