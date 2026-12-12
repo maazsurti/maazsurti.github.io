@@ -28,8 +28,8 @@ jobs:
       - name: Build project
         run: npm run build
         env:
-          VITE_POSTHOG_KEY: ${{ secrets.POSTHOG_KEY }}
-          VITE_POSTHOG_HOST: ${{ vars.POSTHOG_HOST }}
+          VITE_UMAMI_WEBSITE_ID: ${{ secrets.UMAMI_WEBSITE_ID }}
+          VITE_UMAMI_SCRIPT_HOST: ${{ vars.UMAMI_SCRIPT_HOST }}
 
       - name: Deploy to gh-pages
         uses: peaceiris/actions-gh-pages@v3

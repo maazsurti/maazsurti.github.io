@@ -1,30 +1,14 @@
-const DEFAULT_HOST = 'https://relay.maazsurti.com'
-
-function analyticsKey(): string {
-  return import.meta.env.VITE_POSTHOG_KEY ?? ''
-}
-
-function analyticsHost(): string {
-  return import.meta.env.VITE_POSTHOG_HOST || DEFAULT_HOST
-}
+const DEFAULT_SCRIPT_HOST = 'https://cloud.umami.is/script.js'
 
 export function initAnalytics(): void {
-  const key = analyticsKey()
-  if (!key || import.meta.env.DEV) return
+  const websiteId = import.meta.env.VITE_UMAMI_WEBSITE_ID ?? ''
+  if (!websiteId || import.meta.env.DEV) return
 
-  // Loaded lazily so the SDK stays out of the main bundle and off the first paint.
-  void import('posthog-js').then(({ default: posthog }) => {
-    posthog.init(key, {
-      api_host: analyticsHost(),
-      ui_host: 'https://us.posthog.com',
-      defaults: '2025-05-24',
-      capture_pageview: 'history_change',
-      capture_pageleave: true,
-      person_profiles: 'identified_only',
-      respect_dnt: true,
-      persistence: 'memory',
-      disable_session_recording: true,
-      disable_surveys: true,
-    })
-  })
+  const scriptHost = import.meta.env.VITE_UMAMI_SCRIPT_HOST || DEFAULT_SCRIPT_HOST
+  const script = document.createElement('script')
+  script.src = scriptHost
+  script.defer = true
+  script.dataset.websiteId = websiteId
+  script.dataset.hostUrl = new URL(scriptHost).origin
+  document.head.appendChild(script)
 }
