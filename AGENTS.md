@@ -20,13 +20,12 @@ No UI framework — the DOM is rendered from plain HTML template strings and wir
 - `src/router.ts`: history-API router (`/` and `/apps/:id`), intercepts same-origin link clicks.
 - `src/components/`: one module per page section, each exporting `render*(): string` plus a `bind*()` where behaviour is needed.
 - `src/dom.ts`: `escapeHtml`, `mountHtml`, session-storage and year helpers.
-- `src/analytics.ts`: PostHog init, called from `src/main.ts` after the router starts.
+- `src/analytics.ts`: Umami tracker loader, called from `src/main.ts` after the router starts.
 - `src/motion.ts` / `src/reveal.ts` / `src/loader.ts`: motion and shell behaviour.
 - `Utilities/data/`: portfolio content data (`apps.ts`, `timeline.ts`).
 - `Utilities/utils/`: shared helper utilities.
 - `src/index.css`: global styles, Tailwind import, fonts, and theme tokens.
 - `public/`: static assets and SEO files.
-- `analytics-proxy/`: Cloudflare Worker that reverse-proxies PostHog at `relay.maazsurti.com`.
 - `tests/`: Vitest + jsdom tests, one file per module group.
 
 ## Conventions
@@ -41,11 +40,10 @@ No UI framework — the DOM is rendered from plain HTML template strings and wir
 
 ## Analytics
 
-- PostHog loads only in production builds with `VITE_POSTHOG_KEY` set.
-- The project key lives in `~/MEGA/Keys/posthog-portfolio-project-key.txt` and feeds the GitHub Actions secret `POSTHOG_KEY`.
-- Events go through the Cloudflare Worker in `analytics-proxy/`, served at `relay.maazsurti.com`, which forwards to PostHog US. Deploy it by hand with `npx wrangler deploy` from that folder; CI does not deploy it.
-- `VITE_POSTHOG_HOST` overrides the proxy host at build time.
-- Tracking is anonymous and cookieless (memory persistence, no session recording), so the site needs no consent banner.
+- Umami tracker loads only in production builds with `VITE_UMAMI_WEBSITE_ID` set.
+- The default script host is Umami Cloud (`https://cloud.umami.is/script.js`); `VITE_UMAMI_SCRIPT_HOST` overrides it, e.g. for a self-hosted instance.
+- Tracking is anonymous and cookieless, so the site needs no consent banner.
+- The session-replay/heatmap recorder script is not loaded.
 
 ## Notes
 
