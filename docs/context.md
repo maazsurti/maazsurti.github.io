@@ -28,3 +28,9 @@ The real shipped work cited on both pages: named apps, 15+ production apps, 8+ A
 
 ## Liquid Glass
 The header surface on both pages. Provided by `gentpan/liquidglass` as `<lg-panel class="nav">`; it refracts content behind it in Chromium and falls back to a frosted blur in Safari and Firefox.
+
+## Brief form
+The single on-site contact dialog opened by every offer CTA. It captures a replyable contact (name, valid email, optional phone and company), offer-specific toggles, and the requirements. Submission goes to the Cloudflare Worker; there is no email-app redirect.
+
+## Brief Worker
+The deployed Cloudflare Worker that validates a brief and emails the full submission to Maaz with Reply-To set to the submitter. It stores no inquiries.

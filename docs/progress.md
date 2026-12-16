@@ -15,6 +15,8 @@ What is built and working.
 - Header uses the self-hosted `gentpan/liquidglass` `<lg-panel>` component with a CSS fallback; Chromium renders SVG displacement refraction, Safari/Firefox fall back to frosted blur.
 - Mobile bento: tiles and steps use two-column grids, stats form one row, proof cards stay horizontal. Home is about 6,500px at 390px; Product Engineer about 5,600px.
 - Self-hosted Gabarito, Instrument Sans, and DM Mono via Fontsource.
+- All offer CTAs open one accessible brief dialog: name and valid email required, optional phone and company, offer-specific toggles with "Not sure yet" preselected, inline validation, keyboard-operable controls, focus return, loading, error, and success states. No `mailto:` redirects remain.
+- A Cloudflare Worker at `https://portfolio-brief-form.node-api.workers.dev/api/brief` validates the brief and emails every field to `hello@maazsurti.com` with Reply-To set to the submitter. No inquiry storage or admin panel.
 
 ## Verification
 
@@ -23,4 +25,6 @@ What is built and working.
 - `npm run build` passes.
 - Browser-checked at 1440, 768, and 390 on both offer pages: no horizontal overflow, no broken images, no console errors, all images have dimensions and alt text, no duplicate IDs or missing hash targets.
 - Hero and section-below regions contain zero real `<img>` screenshots; proof sections carry four screenshots on home and seven on Product Engineer.
+- Browser-verified in Playwright at 1440x900 and 390x844 on both pages: every CTA opens the right form, toggles work by mouse and keyboard, validation/error/success states appear, focus returns on Escape, no mailto or console errors, no horizontal overflow.
+- A real browser submission was delivered: recipient `hello@maazsurti.com`, Reply-To set to the test email, and the received body contained name, email, phone, company, offer, toggles, and requirements. CORS allow/block, validation, and honeypot responses verified against the deployed Worker.
 - Liquid Glass verified in Chromium at 1440: `lg-panel` upgrades and `.lg-surface__glass` receives a `backdrop-filter: url(#...)`. Safari and Firefox use the library's documented frosted-blur fallback.

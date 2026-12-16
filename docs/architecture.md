@@ -31,6 +31,15 @@ The app is plain TypeScript plus jQuery. There is no component framework and no 
 - The reserve page footer contains the link back to `/`: "Building a product? Meet Launchsmith →".
 - Both are standard same-origin anchors, so the router handles them; they are also deep-linkable through the 404 fallback.
 
+## Brief form and Worker
+
+- Every offer CTA is a same-page anchor with `data-brief`. `initBriefForm()` mounts one dialog outside `#root`; clicking a CTA opens it with copy and toggle labels for that offer, and Escape, backdrop, or the close button returns focus to the CTA.
+- The dialog owns its CSS in `src/briefForm.css`, imported once by `src/main.ts`. Fields cover name, email, optional phone and company, offer-specific toggles with a default "Not sure yet", and requirements. Validation is inline and accessible; a duplicate submit is blocked while a POST is in flight.
+- The client posts JSON to the endpoint in `VITE_BRIEF_ENDPOINT`, defaulting to `https://portfolio-brief-form.node-api.workers.dev/api/brief`.
+- `worker/index.ts` is a single POST endpoint. It restricts CORS to the production origin, www, and localhost origins, validates field types, lengths, size, offer, and email syntax, drops honeypot hits, and applies an in-process per-IP throttle.
+- Delivery is one formatted plain-text email to `hello@maazsurti.com` with Reply-To set to the submitter. The Worker opens a TLS SMTP socket to Zoho and authenticates with the Wrangler secret `SMTP_PASS`. No database, KV, D1, inbox, or admin panel stores inquiries; the response is success or error JSON only.
+- Deploy with `npm run worker:deploy`; `npm run worker:tail` streams diagnostics. The GitHub Pages site remains a static build.
+
 ## Styling
 
 - Each offer page carries its own stylesheet beside its module. Shared identity tokens live in both page stylesheets: canvas `#0B0C0E`, elevated surfaces `#121418`/`#15181C`, bone text `#F3EFE6`, muted `#A3A296`, accent `#D6FF4B`, plus semantic tokens for lines and panels.

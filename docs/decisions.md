@@ -79,3 +79,11 @@ Why the current site is built the way it is.
 **Why:** The top of the page sells Launchsmith as a flexible product engagement, not a mobile-only gallery. Real screenshots remain as evidence where proof belongs.
 
 **Consequences / constraints:** Keep the phone and tile mockups built from CSS and inline SVG. Do not reintroduce `<img>` app screenshots in the top regions. Keep mockup corner radii concentric (outer radius − padding − 1px border) and animate the whole device, never just its screen. `slate/1.jpg` is not used anywhere.
+
+## Brief delivery by email only
+
+**Decision:** The on-site brief form sends every submission as an email to `hello@maazsurti.com` through one Cloudflare Worker. No database, KV, D1, admin panel, or inquiry store exists.
+
+**Why:** The brief should land in the inbox Maaz already reads. A second system to host, secure, and check adds no value to a short contact flow.
+
+**Consequences / constraints:** The Worker holds only the SMTP password as a Wrangler secret and returns only success/error JSON. Contact details, offer, toggles, and requirements all appear in the email body, with Reply-To set to the submitter. CORS stays limited to the site and localhost. Client configuration uses a checked-in endpoint default plus `VITE_BRIEF_ENDPOINT` override.

@@ -24,6 +24,8 @@ The site is productized, not a resume. `/` is **Launchsmith**, a whole-product b
 - `src/pages/notFound.ts`: not-found page.
 - `public/liquidglass/`: self-hosted MIT copies of `gentpan/liquidglass` (`components.js`, `liquid-glass.js`, `LICENSE`) used for the Liquid Glass header.
 - `src/dom.ts`: `mountHtml` and `currentYear`.
+- `src/briefForm.ts` / `.css`: the shared brief dialog mounted once by `src/main.ts`. Offer CTAs carry `data-brief`; the form posts JSON to the Worker.
+- `worker/index.ts` / `worker/wrangler.jsonc`: Cloudflare Worker that validates a brief and emails it. Deploy with `npm run worker:deploy`.
 - `src/analytics.ts`: Umami tracker loader, called from `src/main.ts` after the router starts.
 - `src/index.css`: base document styles (`#0B0C0E` canvas, `#F3EFE6` text).
 - `public/`: static assets, app screenshots used in proof sections, resume, OG image, sitemap, robots, and the SPA fallback.
@@ -36,6 +38,9 @@ The site is productized, not a resume. `/` is **Launchsmith**, a whole-product b
 - Copy and layout live in the page modules. Keep the proof facts real: 15+ production apps, 8+ App Store releases, and the named live apps. Do not invent clients, quotes, prices, timelines, or guarantees.
 - The shared identity is **On Device**: graphite canvas, warm bone type, one chartreuse action accent, Gabarito display, Instrument Sans body, DM Mono metadata. Real app screenshots appear only in proof/case-study sections below the fold.
 - The header is a Liquid Glass surface on both pages: `<lg-panel class="nav" ...>` inside `header.nav-shell`. Keep the `:not(:defined)` fallback styles and the `lg-panel__body` flex layout. `src/main.ts` loads `/liquidglass/components.js` at runtime when `ResizeObserver` exists; tests skip that load.
+- Every offer CTA opens the on-site brief form. No `mailto:` links or email-app redirects remain; plain email addresses are copyable text.
+- The brief form requires name and a valid email, offers optional phone and company, uses offer-specific toggle pills with a preselected “Not sure yet”, and validates inline. The Worker returns only success/error JSON; it stores no inquiries.
+- Email delivery uses the Worker SMTP client and the Wrangler secret `SMTP_PASS`. Never commit or print that value. `VITE_BRIEF_ENDPOINT` overrides the checked-in production endpoint.
 - Founder-facing copy on `/` describes outcomes, not implementation. Do not put stack names, CI tools, language tags, API vocabulary, or release-pipeline jargon in visible home copy. Technical detail belongs on `/product-engineer`.
 - Do not sell the work as a fixed four-part package. Website, mobile app, admin panel, and backend are options scoped to what the product needs; mobile is framed as optional.
 - Real app screenshots belong only in the proof/case-study sections. The header, hero, and the section directly below the hero use device mockups with inline SVG mock UI instead. Do not put app screenshots in those top regions.
