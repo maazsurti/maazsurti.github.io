@@ -40,7 +40,7 @@ const body = `
         </p>
       </div>
 
-      <div class="stage rise rise-3" aria-label="The Product Build package with a real shipped app on a phone">
+      <div class="stage rise rise-3" aria-label="The Product Build package">
         <div class="stage-frame" aria-hidden="true"></div>
 
         <div class="box" aria-hidden="true">
@@ -57,11 +57,7 @@ const body = `
           </div>
         </div>
 
-        <div class="phone">
-          <div class="frame">
-            <img src="/screenshots/gatherly/2.jpg" alt="Plus One events app showing RSVP totals, attendance counts, and a guest list" width="322" height="696" fetchpriority="high">
-          </div>
-        </div>
+
       </div>
     </div>
   </section>
@@ -127,9 +123,6 @@ const body = `
             <h3>A real app when mobile matters</h3>
             <p>When an app makes the product better, I build a proper iPhone app, not a shrunk-down website. When it doesn’t, we leave it out.</p>
             <p class="tile-spec">Optional, not assumed<br>Built for real use</p>
-          </div>
-          <div class="mini-phone" aria-hidden="true">
-            <div class="frame"><img src="/screenshots/gatherly/2.jpg" alt="" width="322" height="696" loading="lazy"></div>
           </div>
         </article>
 
@@ -231,9 +224,6 @@ const body = `
 
       <div class="receipts-grid">
         <article class="proof-card pc-slate">
-          <div class="pc-media pc-media-left">
-            <img src="/screenshots/slate/2.jpg" alt="Slate transactions screen showing today's sales item by item" width="320" height="696" loading="lazy">
-          </div>
           <span class="tile__arrow" aria-hidden="true">↗</span>
           <div class="pc-body">
             <p class="rc-meta">Accounting · 2026 · Live demo</p>
@@ -244,9 +234,6 @@ const body = `
         </article>
 
         <article class="proof-card pc-onward">
-          <div class="pc-media pc-media-right">
-            <img class="img-promo" src="/screenshots/swifthaul/3.jpg" alt="Onward tracking screen showing a live delivery moving on a city map" width="322" height="696" loading="lazy">
-          </div>
           <span class="tile__arrow" aria-hidden="true">↗</span>
           <div class="pc-body">
             <p class="rc-meta">Logistics · 2024 · Live on the App Store</p>
@@ -257,9 +244,6 @@ const body = `
         </article>
 
         <article class="proof-card pc-bloom">
-          <div class="pc-media pc-media-left">
-            <img src="/screenshots/loopmarket/3.jpg" alt="Second Bloom search and category filter screen for the marketplace" width="320" height="696" loading="lazy">
-          </div>
           <span class="tile__arrow" aria-hidden="true">↗</span>
           <div class="pc-body">
             <p class="rc-meta">Marketplace · 2024 · Live on the App Store</p>
@@ -270,9 +254,6 @@ const body = `
         </article>
 
         <article class="proof-card pc-plus">
-          <div class="pc-media pc-media-right">
-            <img src="/screenshots/gatherly/2.jpg" alt="Plus One event detail screen with guest attendance counts and a contact list" width="322" height="696" loading="lazy">
-          </div>
           <span class="tile__arrow" aria-hidden="true">↗</span>
           <div class="pc-body">
             <p class="rc-meta">Events · 2025 · Live on the App Store</p>

@@ -45,10 +45,6 @@ const body = `
           <div class="spec-row"><dt>LOCATION</dt><dd>Remote or hybrid</dd></div>
           <div class="spec-row"><dt>STATUS</dt><dd><span class="ok">●</span> Open to product engineering roles</dd></div>
         </dl>
-        <div class="spec-shots">
-          <figure><img src="/screenshots/swifthaul/1.jpg" alt="Onward logistics app booking flow on iPhone" width="322" height="696"><figcaption>ONWARD — LIVE</figcaption></figure>
-          <figure><img src="/screenshots/gatherly/2.jpg" alt="Plus One events app showing RSVP totals and a guest list" width="322" height="696"><figcaption>PLUS ONE — LIVE</figcaption></figure>
-        </div>
         <div class="spec-foot"><span>15+ PRODUCTION APPS</span><span>8+ APP STORE RELEASES</span></div>
       </aside>
     </div>
@@ -100,29 +96,25 @@ const body = `
 
       <div class="cases">
         <a class="case" href="https://apps.apple.com/in/app/lorrynow/id6746252731" target="_blank" rel="noopener">
-          <div class="case-img"><img src="/screenshots/swifthaul/2.jpg" alt="Onward logistics booking and tracking screens" width="322" height="696"></div>
           <div class="case-body"><p class="meta">Logistics · SwiftUI · iOS · EN + AR · 2024</p><h3>Onward</h3><p>Built the customer-facing booking, tracking, wallet, and bilingual service flows for a live logistics marketplace. On-demand logistics booking for time-sensitive moves.</p><span class="case-link">Open in App Store</span></div>
         </a>
         <a class="case" href="https://maazsurti.com/slate/" target="_blank" rel="noopener">
-          <div class="case-img"><img src="/screenshots/slate/2.jpg" alt="Slate accounting product screens with inventory and reporting" width="320" height="696"></div>
           <div class="case-body"><p class="meta">Accounting · Flutter · Android · iOS · Web · 2026</p><h3>Slate</h3><p>Built end to end: Flutter app for Android, iOS, and web, a local-first database on drift/SQLite, quick-sale flows, inventory, reporting, customer credit, localization, and an interactive web showcase.</p><span class="case-link">Open live demo</span></div>
         </a>
       </div>
       <div class="cases2">
         <a class="case" href="https://apps.apple.com/in/app/secondhand-souq/id6741193174" target="_blank" rel="noopener">
-          <div class="case-img"><img src="/screenshots/loopmarket/1.jpg" alt="Second Bloom marketplace screens across phone and desktop" width="320" height="696"></div>
           <div class="case-body"><p class="meta">Marketplace · SwiftUI · iOS · macOS · visionOS · 2024</p><h3>Second Bloom</h3><p>Owned a multi-platform SwiftUI marketplace release across iPhone, macOS, and visionOS with localized buyer and seller flows.</p><span class="case-link">Open in App Store</span></div>
         </a>
         <a class="case" href="https://apps.apple.com/us/app/reflex-kuwait/id1640988212" target="_blank" rel="noopener">
-          <div class="case-img"><img src="/screenshots/wellnest/1.jpg" alt="The Oasis member app screens for club services" width="321" height="696"></div>
           <div class="case-body"><p class="meta">Health &amp; Fitness · SwiftUI · UIKit · iOS · EN · 2022</p><h3>The Oasis</h3><p>Delivered a UIKit-based member app that makes club services easier to discover, navigate, and access on mobile.</p><span class="case-link">Open in App Store</span></div>
         </a>
       </div>
 
       <div class="more-row">
-        <a class="more-item" href="https://apps.apple.com/in/app/vite-kuwait/id6755060002" target="_blank" rel="noopener"><img src="/screenshots/gatherly/1.jpg" alt="Plus One events app screen" width="322" height="696"><span><b>Plus One</b><span>Events · SwiftUI · 2025</span></span></a>
-        <a class="more-item" href="https://apps.apple.com/in/app/fit-habibi/id6736990371" target="_blank" rel="noopener"><img src="/screenshots/motionfit/1.jpg" alt="Form fitness app screen" width="322" height="696"><span><b>Form</b><span>Health &amp; Fitness · 2024</span></span></a>
-        <a class="more-item" href="https://apps.apple.com/us/app/petbook-kuwait/id6476278399" target="_blank" rel="noopener"><img src="/screenshots/pawline/1.jpg" alt="Milo and Co. pet services app screen" width="322" height="696"><span><b>Milo &amp; Co.</b><span>Pet Services · 2023</span></span></a>
+        <a class="more-item" href="https://apps.apple.com/in/app/vite-kuwait/id6755060002" target="_blank" rel="noopener"><span><b>Plus One</b><span>Events · SwiftUI · 2025</span></span></a>
+        <a class="more-item" href="https://apps.apple.com/in/app/fit-habibi/id6736990371" target="_blank" rel="noopener"><span><b>Form</b><span>Health &amp; Fitness · 2024</span></span></a>
+        <a class="more-item" href="https://apps.apple.com/us/app/petbook-kuwait/id6476278399" target="_blank" rel="noopener"><span><b>Milo &amp; Co.</b><span>Pet Services · 2023</span></span></a>
       </div>
     </div>
   </section>
