@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Maaz Surti">
-  <rect width="64" height="64" rx="16" fill="#111111" />
+  <rect width="64" height="64" rx="16" fill="#0B0C0E" />
   <path
     d="M15 48V17l17 22 17-22v31"
     fill="none"
-    stroke="#FAFAF8"
+    stroke="#F3EFE6"
     stroke-width="8"
     stroke-linecap="round"
     stroke-linejoin="round"
@@ -11,9 +11,8 @@
   <path
     d="M47 13 26 53"
     fill="none"
-    stroke="#E5421E"
+    stroke="#D6FF4B"
     stroke-width="6"
     stroke-linecap="round"
   />
-  <circle cx="47" cy="13" r="3.5" fill="#E5421E" />
 </svg>
