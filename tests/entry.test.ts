@@ -7,7 +7,7 @@ describe('app entry wiring', () => {
 
     expect(document.title).toBe('The First Release — Maaz Surti')
     expect(document.querySelector('#root h1')?.textContent?.trim()).toBe(
-      'One developer for the website, app, admin panel, and backend.'
+      'Your first release should feel finished.'
     )
     expect(document.querySelector('a[href="/product-engineer"]')).not.toBeNull()
     expect(document.querySelectorAll('nav [href^="#"]').length).toBeGreaterThan(0)
@@ -20,7 +20,7 @@ describe('app entry wiring', () => {
     expect(document.querySelector('a[href="/"]')).not.toBeNull()
 
     navigate('/')
-    expect(document.querySelector('#root h1')?.textContent).toContain('One developer')
+    expect(document.querySelector('#root h1')?.textContent).toContain('Your first release')
 
     navigate('/nope')
     expect(document.title).toBe('Page not found — Maaz Surti')
