@@ -1,0 +1,9 @@
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "portfolio-brief-form",
+  "main": "index.ts",
+  "compatibility_date": "2026-12-16",
+  "observability": {
+    "enabled": true
+  }
+}

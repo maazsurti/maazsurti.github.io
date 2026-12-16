@@ -15,7 +15,7 @@ const body = `
       <a href="#stack">Stack</a>
       <a href="#start">Brief</a>
     </nav>
-    <a class="nav-cta" href="mailto:hello@maazsurti.com?subject=Role%20brief%20%E2%80%94%20full-stack%20product%20engineer" aria-label="Send a role brief"><span class="cta-full">Send a role brief</span><span class="cta-short" aria-hidden="true">Send brief</span></a>
+    <a class="nav-cta" href="#brief" data-brief="product-engineer" aria-haspopup="dialog" aria-label="Send a role brief"><span class="cta-full">Send a role brief</span><span class="cta-short" aria-hidden="true">Send brief</span></a>
   </lg-panel>
 </header>
 
@@ -28,7 +28,7 @@ const body = `
         <h1>Your roadmap needs a product engineer<span class="accent-dot">.</span></h1>
         <p class="hero-sub">I take your next feature or release from rough idea through the interface, the systems behind it, and launch, then stay for the next one. <strong>15+ production apps. 8+ App Store releases.</strong></p>
         <div class="ctas">
-          <a class="btn btn-white btn-arrow" href="mailto:hello@maazsurti.com?subject=Role%20brief%20%E2%80%94%20full-stack%20product%20engineer">Send a role brief</a>
+          <a class="btn btn-white btn-arrow" href="#brief" data-brief="product-engineer" aria-haspopup="dialog">Send a role brief</a>
           <a class="btn btn-ghostw" href="#receipts">See the receipts</a>
         </div>
         <p class="hero-meta">Full-time or contract · Remote or hybrid · Kuwait City</p>
@@ -189,8 +189,8 @@ const body = `
       <h2>Need a senior engineer for the whole build?</h2>
       <p>Send the role brief with the product context, what you need built, and how you want to engage. I’ll reply with fit and a clear next step.</p>
       <div class="ctas" style="margin-bottom:28px">
-        <a class="btn btn-white btn-arrow" href="mailto:hello@maazsurti.com?subject=Role%20brief%20%E2%80%94%20full-stack%20product%20engineer">Send a role brief</a>
-        <a class="mail-big" href="mailto:hello@maazsurti.com">hello@maazsurti.com</a>
+        <a class="btn btn-white btn-arrow" href="#brief" data-brief="product-engineer" aria-haspopup="dialog">Send a role brief</a>
+        <span class="mail-big">hello@maazsurti.com</span>
       </div>
       <footer>
         <p class="f-id">Maaz Surti · Full-Stack Product Engineer · Kuwait City, remote or hybrid</p>

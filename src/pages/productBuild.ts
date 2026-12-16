@@ -17,7 +17,7 @@ const body = `
       <a href="#how">How it ships</a>
       <a href="#receipts">Proof</a>
     </nav>
-    <a class="nav-cta" href="mailto:hello@maazsurti.com?subject=Launchsmith%20%E2%80%94%20founder%20build">Start a build</a>
+    <a class="nav-cta" href="#brief" data-brief="launchsmith" aria-haspopup="dialog">Start a build</a>
   </lg-panel>
 </header>
 
@@ -30,7 +30,7 @@ const body = `
         <h1 id="hero-title" class="rise rise-2">You’ve got a product to launch. I’ll build it<span class="accent-dot">.</span></h1>
         <p class="lede rise rise-3">I’m Maaz Surti, a full-stack product engineer. I build the product a founder needs to launch, then get it live.</p>
         <div class="hero-ctas rise rise-4">
-          <a class="btn btn--primary" href="mailto:hello@maazsurti.com?subject=Launchsmith%20%E2%80%94%20founder%20build">Start a build</a>
+          <a class="btn btn--primary" href="#brief" data-brief="launchsmith" aria-haspopup="dialog">Start a build</a>
           <a class="btn btn--ghost" href="#inside">Open the box <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M6 14l6 6 6-6"/></svg></a>
         </div>
         <p class="hero-proof rise rise-4">
@@ -416,8 +416,8 @@ const body = `
         <h2 id="final-title">Tell me what you want to launch<span class="accent-dot">.</span></h2>
         <p>One short call to check the fit. If it makes sense, you get a written scope and we start on the first piece of the build.</p>
         <div class="final-ctas">
-          <a class="btn btn--primary" href="mailto:hello@maazsurti.com?subject=Launchsmith%20%E2%80%94%20founder%20build">Start a build</a>
-          <a class="final-email" href="mailto:hello@maazsurti.com">hello@maazsurti.com</a>
+          <a class="btn btn--primary" href="#brief" data-brief="launchsmith" aria-haspopup="dialog">Start a build</a>
+          <span class="final-email">hello@maazsurti.com</span>
         </div>
       </div>
     </div>
@@ -445,7 +445,7 @@ const body = `
     </div>
     <div class="footer-bottom">
       <span>© <span>${currentYear()}</span> Maaz Surti — Kuwait City / Remote</span>
-      <a href="mailto:hello@maazsurti.com">hello@maazsurti.com</a>
+      <span>hello@maazsurti.com</span>
     </div>
   </div>
 </footer>

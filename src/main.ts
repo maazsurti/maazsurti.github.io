@@ -9,7 +9,9 @@ import '@fontsource/instrument-sans/400-italic.css'
 import '@fontsource/dm-mono/400.css'
 import '@fontsource/dm-mono/500.css'
 import './index.css'
+import './briefForm.css'
 import { initAnalytics } from './analytics'
+import { initBriefForm } from './briefForm'
 import { mountHtml } from './dom'
 import { LAUNCHSMITH_TITLE, renderProductBuild } from './pages/productBuild'
 import { NOT_FOUND_TITLE, renderNotFound } from './pages/notFound'
@@ -47,6 +49,7 @@ function render(route: Route): void {
 }
 
 startRouter(render)
+initBriefForm()
 
 function loadLiquidGlass(): void {
   if (typeof window === 'undefined' || typeof ResizeObserver === 'undefined') return
