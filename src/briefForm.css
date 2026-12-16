@@ -208,7 +208,7 @@
 
 .bf-submit:disabled { opacity: 0.65; cursor: wait; }
 
-.bf-note { margin: 0; color: #a3a296; font-size: 12.5px; }
+.bf-privacy { margin: -6px 0 0; color: #a3a296; font-size: 12.5px; line-height: 1.45; }
 
 .bf-success { padding: 8px 0 4px; }
 
