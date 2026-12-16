@@ -38,8 +38,8 @@ The app is plain TypeScript plus jQuery. There is no component framework and no 
 - The header is a **Liquid Glass** surface using the self-hosted `gentpan/liquidglass` module (`public/liquidglass/components.js` and `liquid-glass.js`, MIT). The module is loaded at runtime from `src/main.ts`; until it upgrades, the fallback CSS renders a frosted pill. Chromium gets real SVG displacement refraction through `backdrop-filter`; Safari and Firefox use the library's frosted-blur fallback over arbitrary DOM.
 - Home-page copy stays founder-facing: stack names, CI tools, language tags, and API vocabulary belong on `/product-engineer`.
 - Motion is CSS only: short load entrances, hover lift/zoom, press states, and a slow ticker on the home hero. Every page stylesheet includes a `prefers-reduced-motion: reduce` guard.
-- Mobile layout keeps the bento rhythm: inside tiles and build steps switch to compact two-column grids, stats become three columns, and proof cards stay horizontal (image left or right, copy beside). The fixed header wraps to two rows, and both pages add hero top padding to clear it.
-- Images are real app screenshots from `public/screenshots`, each with width, height, and alt attributes. Decorative UI in the product-box illustration is CSS-drawn.
+- Mobile layout keeps the bento rhythm: inside tiles and build steps switch to compact two-column grids, stats become three columns, and proof cards become compact typographic cards. The fixed header wraps to two rows, and both pages add hero top padding to clear it.
+- No app screenshots are rendered at present. The hero illustration is the CSS-built product box; proof cards are typographic and link out to the live stores or demo. `public/screenshots` is kept for later.
 
 ## Testing
 

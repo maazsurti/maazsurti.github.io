@@ -26,7 +26,7 @@ The site is productized, not a resume. `/` is **The Product Build**, a whole-pro
 - `src/dom.ts`: `mountHtml` and `currentYear`.
 - `src/analytics.ts`: Umami tracker loader, called from `src/main.ts` after the router starts.
 - `src/index.css`: base document styles (`#0B0C0E` canvas, `#F3EFE6` text).
-- `public/`: static assets, real screenshots, resume, OG image, sitemap, robots, and the SPA fallback.
+- `public/`: static assets, screenshots kept for later, resume, OG image, sitemap, robots, and the SPA fallback.
 - `tests/`: Vitest + jsdom tests.
 
 ## Conventions
@@ -34,11 +34,11 @@ The site is productized, not a resume. `/` is **The Product Build**, a whole-pro
 - Each page module exports a `render*(): string` function that returns `<style>${css}</style>` plus its markup. Mount with `mountHtml`; there is no bind step.
 - Page CSS lives beside its page module and is imported with `?inline`. It is global while that page is mounted; keep selectors inside the page's own design and do not rely on styles from another page.
 - Copy and layout live in the page modules. Keep the proof facts real: 15+ production apps, 8+ App Store releases, and the named live apps. Do not invent clients, quotes, prices, timelines, or guarantees.
-- The shared identity is **On Device**: graphite canvas, warm bone type, one chartreuse action accent, Gabarito display, Instrument Sans body, DM Mono metadata. Real screenshots carry their own app colours.
+- The shared identity is **On Device**: graphite canvas, warm bone type, one chartreuse action accent, Gabarito display, Instrument Sans body, DM Mono metadata. No app screenshots are rendered for now; the hero is a CSS-built product box and proof cards are typographic.
 - The header is a Liquid Glass surface on both pages: `<lg-panel class="nav" ...>` inside `header.nav-shell`. Keep the `:not(:defined)` fallback styles and the `lg-panel__body` flex layout. `src/main.ts` loads `/liquidglass/components.js` at runtime when `ResizeObserver` exists; tests skip that load.
 - Founder-facing copy on `/` describes outcomes, not implementation. Do not put stack names, CI tools, language tags, API vocabulary, or release-pipeline jargon in visible home copy. Technical detail belongs on `/product-engineer`.
-- Do not sell the work as a fixed four-part package. Website, mobile app, admin panel, and backend are options scoped to what the product needs; mobile is framed as optional. Hero art is the product box plus one real screenshot, not four literal mockup cut-outs.
-- Keep the mobile bento: inside tiles, build steps, and stats use compact two-column grids at phone width; proofs stay horizontal cards. Do not collapse the page into a single narrow stack.
+- Do not sell the work as a fixed four-part package. Website, mobile app, admin panel, and backend are options scoped to what the product needs; mobile is framed as optional. Hero art is the product box alone. Device frames and app screenshots are removed for now; do not reintroduce mobile-only screenshots until there is broader visual evidence.
+- Keep the mobile bento: inside tiles, build steps, and stats use compact two-column grids at phone width; proof cards stay compact typographic cards. Do not collapse the page into a single narrow stack.
 - One primary buyer per page. The home page sells The Product Build to founders; the footer is the only doorway to The Product Engineer. Keep it that way unless positioning changes.
 - Every animation must degrade under `prefers-reduced-motion: reduce`. Content is visible at load; entrance animations finish quickly and never gate content.
 - The fixed header overlaps page content unless the hero clears it: home hero and Product Engineer `.hero-in` both need top padding for the wrapped mobile header (about 160px at 390px).

@@ -20,7 +20,7 @@ Why the current site is built the way it is.
 
 ## On Device visual system
 
-**Decision:** Graphite canvas, warm bone text, one chartreuse action accent, rounded bento tiles, and real app screenshots as the colour source. Gabarito for display, Instrument Sans for body, DM Mono for metadata.
+**Decision:** Graphite canvas, warm bone text, one chartreuse action accent, rounded bento tiles, and a CSS-built product box as the hero object. No app screenshots are rendered for now. Gabarito for display, Instrument Sans for body, DM Mono for metadata.
 
 **Why:** It makes the work look like a product a buyer can purchase and keeps the shipped apps central.
 
@@ -66,8 +66,8 @@ Why the current site is built the way it is.
 
 ## Compact bento on phones
 
-**Decision:** At phone width, the bento system stays dense instead of stacking every tile: inside tiles and steps become two-column grids, stats become a three-column row, proof cards become horizontal image-and-copy cards, and the header wraps to two rows with a short CTA label.
+**Decision:** At phone width, the bento system stays dense instead of stacking every tile: inside tiles and steps become two-column grids, stats become a three-column row, proof cards stay compact typographic cards, and the header wraps to two rows with a short CTA label.
 
-**Why:** The first mobile pass stacked full-width visuals and cards into a page over 12,000px tall. Two-column bento groups and horizontal proof cards keep the product-showroom character while cutting the page roughly in half.
+**Why:** The first mobile pass stacked full-width visuals and cards into a page over 12,000px tall. Two-column bento groups and compact proof cards keep the product-showroom character while cutting the page roughly in half.
 
 **Consequences / constraints:** Check both pages at 390px after layout edits; maintain 44px touch targets and zero horizontal overflow.

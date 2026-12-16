@@ -26,7 +26,7 @@ npm run preview    # preview the production build
 - `src/pages/` — page modules and their CSS: `productBuild.*`, `productEngineer.*`, `notFound.ts`.
 - `src/dom.ts` — `mountHtml` and `currentYear`.
 - `src/index.css` — base dark document styles.
-- `public/` — static assets, screenshots, resume, SEO files, the GitHub Pages SPA fallback, and self-hosted `liquidglass/` (`gentpan/liquidglass`, MIT).
+- `public/` — static assets, screenshots kept for later, resume, SEO files, the GitHub Pages SPA fallback, and self-hosted `liquidglass/` (`gentpan/liquidglass`, MIT).
 - `tests/` — Vitest + jsdom tests.
 
 Deployment runs through `.github/workflows/deploy.yaml` to GitHub Pages; `public/404.html` stashes deep-link paths in `sessionStorage` and `index.html` restores them before the app boots.
