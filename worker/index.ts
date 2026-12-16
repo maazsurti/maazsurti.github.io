@@ -40,7 +40,7 @@ const NEED_LABELS: Record<string, string> = {
 
 const OFFER_LABELS: Record<Offer, string> = {
   launchsmith: 'Launchsmith build',
-  'product-engineer': 'Role brief',
+  'product-engineer': 'role brief',
 }
 
 const SMTP_HOST = 'smtppro.zoho.in'
@@ -158,7 +158,7 @@ async function command(
   }
 }
 
-async function sendBriefEmail(env: Env, fields: {
+interface BriefFields {
   name: string
   email: string
   phone: string
@@ -166,7 +166,159 @@ async function sendBriefEmail(env: Env, fields: {
   offer: Offer
   needs: string[]
   message: string
-}): Promise<void> {
+}
+
+function escapeHtml(value: string): string {
+  return value.replace(/[&<>"']/g, char => {
+    switch (char) {
+      case '&':
+        return '&amp;'
+      case '<':
+        return '&lt;'
+      case '>':
+        return '&gt;'
+      case '"':
+        return '&quot;'
+      default:
+        return '&#39;'
+    }
+  })
+}
+
+function buildPlainText(fields: BriefFields, needLabels: string[]): string {
+  return [
+    `New ${OFFER_LABELS[fields.offer]}`,
+    '',
+    'Contact',
+    `Name: ${fields.name}`,
+    `Email: ${fields.email}`,
+    `Phone: ${fields.phone || '—'}`,
+    `Company / project: ${fields.company || '—'}`,
+    '',
+    `Offer / page: ${fields.offer}`,
+    `Need: ${needLabels.join(', ') || '—'}`,
+    '',
+    'Requirements',
+    fields.message,
+    '',
+    `Reply directly to this email to reach ${fields.name} (${fields.email}).`,
+  ].join('\n')
+}
+
+function buildHtmlEmail(fields: BriefFields, needLabels: string[]): string {
+  const esc = escapeHtml
+  const copy =
+    fields.offer === 'launchsmith'
+      ? {
+          mark: 'LS',
+          brand: 'Launchsmith',
+          eyebrow: 'LAUNCHSMITH · NEW BRIEF',
+          headline: 'New Launchsmith build',
+          needs: 'What the build needs',
+        }
+      : {
+          mark: 'PE',
+          brand: 'The Product Engineer',
+          eyebrow: 'THE PRODUCT ENGINEER · NEW ROLE BRIEF',
+          headline: 'New role brief',
+          needs: 'How they want to work together',
+        }
+  const chips = needLabels.length
+    ? needLabels
+        .map(
+          label =>
+            `<span style="display:inline-block;margin:0 6px 8px 0;padding:7px 12px;border:1px solid #4C5C23;border-radius:999px;background-color:#1F2714;color:#D6FF4B;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:700;line-height:1.2;">${esc(label)}</span>`,
+        )
+        .join('\n')
+    : '<span style="font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#A3A296;">Not specified</span>'
+  const optional = (value: string) =>
+    value ? esc(value) : '<span style="color:#A3A296;">Not provided</span>'
+  const contactRows = [
+    ['Name', esc(fields.name)],
+    [
+      'Email',
+      `<a href="mailto:${esc(fields.email)}" style="color:#D6FF4B;text-decoration:underline;">${esc(fields.email)}</a>`,
+    ],
+    ['Phone', optional(fields.phone)],
+    ['Company / project', optional(fields.company)],
+  ]
+    .map(([label, value], index) => {
+      const divider = index === 0 ? '' : 'border-top:1px solid #262B31;'
+      return [
+        '<tr>',
+        `<td width="110" valign="top" style="width:110px;padding:11px 0;${divider}font-family:'Courier New',Courier,monospace;font-size:10px;font-weight:700;letter-spacing:1.2px;line-height:1.5;text-transform:uppercase;color:#A3A296;">${label}</td>`,
+        `<td valign="top" style="padding:11px 0;${divider}font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.5;color:#F3EFE6;word-break:break-word;">${value}</td>`,
+        '</tr>',
+      ].join('\n')
+    })
+    .join('\n')
+  const message = esc(fields.message).replace(/\r?\n/g, '<br>')
+  const subject = `New ${OFFER_LABELS[fields.offer]} from ${fields.name}`
+  const preheader = `${esc(subject)} — reply to ${esc(fields.name)} at ${esc(fields.email)}`
+
+  return `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="supported-color-schemes" content="dark">
+<title>${esc(subject)}</title>
+</head>
+<body style="margin:0;padding:0;background-color:#0B0C0E;-webkit-text-size-adjust:100%;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:transparent;mso-hide:all;font-size:1px;line-height:1px;">${preheader}</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#0B0C0E" style="width:100%;background-color:#0B0C0E;">
+<tr>
+<td align="center" style="padding:32px 16px;">
+<table role="presentation" width="640" cellpadding="0" cellspacing="0" border="0" bgcolor="#15181C" style="width:100%;max-width:640px;background-color:#15181C;border:1px solid #262B31;border-radius:24px;">
+<tr>
+<td style="padding:32px 28px 30px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr>
+<td width="40" valign="middle" bgcolor="#D6FF4B" style="width:40px;height:40px;border-radius:10px;background-color:#D6FF4B;color:#111308;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:700;line-height:40px;text-align:center;">${copy.mark}</td>
+<td valign="middle" style="padding-left:12px;">
+<div style="font-family:Arial,Helvetica,sans-serif;font-size:17px;font-weight:700;line-height:1.2;color:#F3EFE6;">${copy.brand}</div>
+<div style="margin-top:2px;font-family:'Courier New',Courier,monospace;font-size:10px;font-weight:700;letter-spacing:1.4px;line-height:1.4;text-transform:uppercase;color:#A3A296;">by Maaz Surti</div>
+</td>
+</tr>
+</table>
+<div style="height:1px;background-color:#262B31;line-height:1px;font-size:1px;margin:24px 0 26px;">&nbsp;</div>
+<p style="margin:0 0 10px;font-family:'Courier New',Courier,monospace;font-size:11px;font-weight:700;letter-spacing:1.4px;line-height:1.5;text-transform:uppercase;color:#D6FF4B;">${copy.eyebrow}</p>
+<h1 style="margin:0;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:32px;font-weight:800;letter-spacing:-0.8px;line-height:1.15;color:#F3EFE6;">${copy.headline} from ${esc(fields.name)}.</h1>
+<p style="margin:12px 0 0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.55;color:#A3A296;">Sent from the brief form on maazsurti.com. Reply to this email to reach ${esc(fields.name)} directly.</p>
+<p style="margin:30px 0 8px;font-family:'Courier New',Courier,monospace;font-size:10px;font-weight:700;letter-spacing:1.4px;line-height:1.5;text-transform:uppercase;color:#D6FF4B;">Contact</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
+${contactRows}
+</table>
+<p style="margin:28px 0 10px;font-family:'Courier New',Courier,monospace;font-size:10px;font-weight:700;letter-spacing:1.4px;line-height:1.5;text-transform:uppercase;color:#D6FF4B;">${copy.needs}</p>
+<div>
+${chips}
+</div>
+<p style="margin:28px 0 10px;font-family:'Courier New',Courier,monospace;font-size:10px;font-weight:700;letter-spacing:1.4px;line-height:1.5;text-transform:uppercase;color:#D6FF4B;">Requirements</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr>
+<td style="padding:18px 20px;background-color:#0B0C0E;border:1px solid #262B31;border-left:3px solid #D6FF4B;border-radius:12px;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.65;color:#E8E5DC;word-break:break-word;">${message}</td>
+</tr>
+</table>
+<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin-top:26px;">
+<tr>
+<td bgcolor="#D6FF4B" style="border-radius:999px;background-color:#D6FF4B;">
+<a href="mailto:${esc(fields.email)}" style="display:inline-block;padding:13px 24px;border-radius:999px;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:700;line-height:1.2;color:#111308;text-decoration:none;">Reply to ${esc(fields.name)} &rarr;</a>
+</td>
+</tr>
+</table>
+<p style="margin:24px 0 0;font-family:'Courier New',Courier,monospace;font-size:10px;letter-spacing:0.8px;line-height:1.6;color:#A3A296;">Offer: ${OFFER_LABELS[fields.offer]} &middot; Reply-To: ${esc(fields.email)}</p>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</body>
+</html>`
+}
+
+async function sendBriefEmail(env: Env, fields: BriefFields): Promise<void> {
   const socket = connect(
     { hostname: SMTP_HOST, port: SMTP_PORT },
     { secureTransport: 'on' },
@@ -193,38 +345,35 @@ async function sendBriefEmail(env: Env, fields: {
     await command(writer, reader, 'DATA', [354])
 
     const needLabels = fields.needs.map(value => NEED_LABELS[value] ?? value)
-    const lines = [
-      `New ${OFFER_LABELS[fields.offer]}`,
-      '',
-      'Contact',
-      `Name: ${fields.name}`,
-      `Email: ${fields.email}`,
-      `Phone: ${fields.phone || '—'}`,
-      `Company / project: ${fields.company || '—'}`,
-      '',
-      `Offer / page: ${fields.offer}`,
-      `Need: ${needLabels.join(', ') || '—'}`,
-      '',
-      'Requirements',
-      fields.message,
-    ]
+    const plain = buildPlainText(fields, needLabels)
+    const html = buildHtmlEmail(fields, needLabels)
     const subject =
       'New ' +
       OFFER_LABELS[fields.offer] +
       ' from ' +
       headerSafe(fields.name)
-    const headers = [
+    const boundary = `brief-${crypto.randomUUID()}`
+    const mime = [
       'From: hello@maazsurti.com',
       'To: hello@maazsurti.com',
       `Reply-To: ${headerSafe(fields.email)}`,
       `Subject: ${subject}`,
       'MIME-Version: 1.0',
+      `Content-Type: multipart/alternative; boundary="${boundary}"`,
+      '',
+      `--${boundary}`,
       'Content-Type: text/plain; charset=UTF-8',
       'Content-Transfer-Encoding: 8bit',
       '',
-      lines.join('\n'),
+      plain,
+      `--${boundary}`,
+      'Content-Type: text/html; charset=UTF-8',
+      'Content-Transfer-Encoding: 8bit',
+      '',
+      html,
+      `--${boundary}--`,
     ].join('\r\n')
-    const dotStuffed = headers
+    const dotStuffed = mime
       .split('\n')
       .map(line => (line.startsWith('.') ? `.${line}` : line))
       .join('\n')
@@ -239,7 +388,6 @@ async function sendBriefEmail(env: Env, fields: {
     await writer.close().catch(() => {})
   }
 }
-
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const origin = request.headers.get('origin')
