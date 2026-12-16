@@ -1,30 +1,27 @@
 # Context
 
-Domain glossary for Maaz Surti Portfolio. Defines what things ARE — not how they're built or why decisions were made.
+Glossary for the portfolio site.
 
-When a term has a precise meaning in this codebase, it lives here. When a term is used that conflicts with this glossary, call it out immediately.
+## The First Release
+The productized build offer on the home page (`/`), sold to founders. One full-stack product engineer builds the customer website, mobile app, admin panel, and backend, then takes the product live. Product name appears as `The First Release`.
 
-This file is a glossary and nothing else. No implementation detail, no decisions, no task lists.
+## The Product Engineer
+The reserve offer on `/product-engineer`, sold to companies. A productized senior hire — Full-Stack Product Engineer — who owns the whole product from roadmap to launch.
 
----
+## Full-Stack Product Engineer
+Maaz's role and title. Owns website, mobile app, admin panel, backend, and launch.
 
-## App
-A shipped product entry in the portfolio. Defined by the `App` type in `Utilities/data/apps.ts`; surfaces as a card in the homepage AppList and as the `/apps/:id` detail page. Carries a per-app `color` used as its accent.
+## Surfaces
+The four parts of a product named in both offers: customer website, mobile app, admin panel, backend.
 
-## Section
-A top-level homepage band composed in `src/main.ts`: Hero, AppList, Timeline, Skills, Contact, Footer — in that order.
+## Buyer
+Who an offer is written for. Founders own the home page; companies own the reserve page.
 
 ## Route
-One of the recognised URLs: `home` (`/`), `app` (`/apps/:id`), or `notFound`. Resolved by `matchRoute` in `src/router.ts`.
+A recognised URL: `home` (`/`), `productEngineer` (`/product-engineer`), or `notFound`. Resolved by `matchRoute` in `src/router.ts`.
 
-## Reveal
-A scroll-triggered entrance: an element starts hidden and transitions in when it enters the viewport. Authored as `class="reveal" data-reveal="<ms>"` and driven by `observeReveal()` plus the `.reveal` CSS.
+## Reserve offer
+The footer-linked path to `/product-engineer`, kept available without competing with the home hero.
 
-## Entrance
-The on-load animation cascade in the Hero — distinct from a Reveal in that it fires on page load (not scroll), via the `.enter` / `.enter-clip` classes. Gated by the `loaded` class the intro loader adds to `<html>`.
-
-## Accent
-The single brand colour `#E5421E`. The only non-monochrome colour in the editorial palette, used sparingly for emphasis.
-
-## Reduced motion
-The `reduce-motion` class on `<html>`, seeded from the OS preference but overridable. Every animation in `src/index.css` degrades under it.
+## Proof
+The real shipped work cited on both pages: named apps, 15+ production apps, 8+ App Store releases, and 5 years of mobile experience.

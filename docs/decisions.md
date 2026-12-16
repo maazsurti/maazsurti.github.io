@@ -1,57 +1,49 @@
 # Decisions
 
-WHY things are the way they are. Locked architectural choices with rationale.
+Why the current site is built the way it is.
 
-Read this before changing anything structural. No implementation detail or code examples here — those live in `architecture.md`. No task lists — those live in `backlog.md`.
+## Productized offer site, not a resume
 
----
+**Decision:** The site sells two productized offers. The home page (`/`) is **The First Release**, a whole-product build for founders. The reserve offer (`/product-engineer`) is **The Product Engineer**, a full-stack hire for companies, linked only from the footer.
 
-## Quiet editorial aesthetic
+**Why:** Founders and hiring teams buy different things. Leading with one buyer keeps the promise concrete; the footer keeps the second lane available without diluting the hero.
 
-**Decision:** Cream background, near-black ink, single restrained accent (`#E5421E`), serif display typography. No dark mode, no glassmorphism, no gradient text.
+**Consequences / constraints:** Do not split the home hero between buyers. Add or change buyer-facing copy only on the page that owns that buyer.
 
-**Why:** Recruiter-facing portfolio for a senior mobile developer; restraint reads as craft. Trend-driven effects date quickly and dilute the signal.
+## Whole-product Product Engineer positioning
 
-**Consequences / constraints:** New UI must use the existing theme tokens. No second accent colour. Per-app colours are the only sanctioned colour variation.
+**Decision:** The role is **Full-Stack Product Engineer**. Maaz owns the customer website, mobile app, admin panel, backend, and launch.
 
-**Revisit if:** The site is repositioned for a different audience.
+**Why:** The work spans the whole product. Positioning around ownership of the full build differentiates the offer from a mobile-only or front-end-only developer.
 
-## Real data only
+**Consequences / constraints:** Keep the four surfaces visible in copy. Do not name specific backend technologies unless they are confirmed and added.
 
-**Decision:** Every stat and app entry reflects real work — no invented numbers.
+## On Device visual system
 
-**Why:** Service-based credibility; fabricated metrics are a liability in hiring conversations.
+**Decision:** Graphite canvas, warm bone text, one chartreuse action accent, rounded bento tiles, and real app screenshots as the colour source. Gabarito for display, Instrument Sans for body, DM Mono for metadata.
 
-**Consequences / constraints:** Content changes go through `Utilities/data/`. Don't add placeholder stats to fill space.
+**Why:** It makes the work look like a product a buyer can purchase and keeps the shipped apps central.
 
-**Revisit if:** Never, by intent.
+**Consequences / constraints:** Use chartreuse sparingly for primary actions and status; no second brand accent, gradients, glow blobs, glassmorphism, or stock imagery. Include a reduced-motion guard for new motion.
 
-## Motion is additive and reduced-motion-safe
+## Static pages in TypeScript templates with page-scoped CSS
 
-**Decision:** Micro-interactions (load entrance, scroll reveal, hover nudges) implemented with pure CSS + one IntersectionObserver hook — no animation library. All motion is disabled under `prefers-reduced-motion: reduce`.
+**Decision:** Each route is a `render*(): string` module with static markup. Page CSS lives beside it and is imported inline with `?inline`, then mounted inside the page's `<style>` element.
 
-**Why:** Keep the bundle lean and the aesthetic restrained; respect accessibility. The Hero entrance is the deliberate first-impression moment.
+**Why:** The pages need bespoke visual systems and have no shared interactive state. Keeping each page's CSS with the page prevents cross-page selector collisions without adding a CSS framework or runtime.
 
-**Consequences / constraints:** Any new motion must degrade to a static state under the reduced-motion guard in `src/index.css`. Don't reach for a motion library for effects CSS can express.
+**Consequences / constraints:** A page's CSS is global while mounted. Keep selectors inside the page's own design, and do not depend on another page's styles. Remounting replaces both style and markup.
 
-**Revisit if:** Motion needs outgrow CSS (e.g. orchestrated, interruptible sequences).
+## Hash anchors stay native
 
-## No UI framework — vanilla TypeScript + jQuery
+**Decision:** The router skips same-page hash links; the browser scrolls them. Cross-route navigation re-renders and resets scroll, using the hash target when one exists.
 
-**Decision:** The site is plain TypeScript with jQuery for DOM work. No React, no JSX, no component framework. Server state is still just static data in `Utilities/data/`.
+**Why:** The pages rely on in-page navigation; intercepting `#section` links would remount the page and lose the native scroll.
 
-**Why:** The UI is a handful of static, data-driven sections. A framework earns its bundle weight and build complexity when there is shared interactive state to manage; here there is none, so the framework was pure overhead. jQuery keeps the DOM-wiring terse without a render runtime. TypeScript is kept because it costs nothing at runtime and catches template/route mistakes.
+## Real proof only
 
-**Consequences / constraints:** Markup lives in template strings inside `render*()` functions, so Tailwind classes are copied literally and must be preserved exactly. Anything interpolated from data goes through `escapeHtml`. Behaviour is attached after mount by `bind*()` functions rather than by declarative bindings.
+**Decision:** Stats and app facts are real: 15+ production apps, 8+ App Store releases, 5 years of mobile experience, and the named live apps.
 
-**Revisit if:** The site grows real client state (filters, auth, live data) — at that point a framework would earn its cost.
+**Why:** Credibility depends on claims that hold up in a hiring or client conversation.
 
-## Vitest + jsdom for tests
-
-**Decision:** Behaviour is verified with Vitest running in a jsdom environment; no browser or E2E runner.
-
-**Why:** The app is DOM-rendering logic — template output, routing, and motion wiring. jsdom exercises all of that without a browser download, so the suite stays fast enough to run on every change.
-
-**Consequences / constraints:** jsdom gaps (`matchMedia`, `IntersectionObserver`, `scrollTo`) are stubbed in `tests/setup.ts`, not in production code. `tests/entry.test.ts` boots `main.ts` directly, which is the guard against the composition in the entry point drifting.
-
-**Revisit if:** Layout-dependent behaviour (real scroll timing, image loading, responsive breakpoints) needs verification — add a browser runner rather than weakening jsdom tests.
+**Consequences / constraints:** Do not add invented clients, quotes, ratings, prices, timelines, or guarantees.

@@ -2,8 +2,9 @@
 
 ## Project
 
-This is a vanilla TypeScript + jQuery portfolio site built with Vite and Tailwind CSS v4.
-No UI framework — the DOM is rendered from plain HTML template strings and wired with jQuery.
+This is a vanilla TypeScript + jQuery site built with Vite. Pages are rendered from HTML template strings with page-specific CSS. No UI framework and no CSS framework.
+
+The site is productized, not a resume. `/` is **The First Release**, a whole-product build for founders. `/product-engineer` is **The Product Engineer**, a full-stack hire offer for companies and the reserve offer. Each page links to the other from its footer.
 
 ## Commands
 
@@ -16,27 +17,26 @@ No UI framework — the DOM is rendered from plain HTML template strings and wir
 
 ## Structure
 
-- `src/main.ts`: entry point — seeds reduced motion, mounts the loader, starts the router, renders routes.
-- `src/router.ts`: history-API router (`/` and `/apps/:id`), intercepts same-origin link clicks.
-- `src/components/`: one module per page section, each exporting `render*(): string` plus a `bind*()` where behaviour is needed.
-- `src/dom.ts`: `escapeHtml`, `mountHtml`, session-storage and year helpers.
+- `src/main.ts`: entry point — loads fonts and base CSS, starts the router, renders the matched route, resets scroll, starts analytics.
+- `src/router.ts`: history-API routes (`/`, `/product-engineer`, not-found); intercepts same-origin links but leaves same-page hash anchors to the browser.
+- `src/pages/firstRelease.ts` / `.css`: **The First Release** home page.
+- `src/pages/productEngineer.ts` / `.css`: **The Product Engineer** reserve page.
+- `src/pages/notFound.ts`: not-found page.
+- `src/dom.ts`: `mountHtml` and `currentYear`.
 - `src/analytics.ts`: Umami tracker loader, called from `src/main.ts` after the router starts.
-- `src/motion.ts` / `src/reveal.ts` / `src/loader.ts`: motion and shell behaviour.
-- `Utilities/data/`: portfolio content data (`apps.ts`, `timeline.ts`).
-- `Utilities/utils/`: shared helper utilities.
-- `src/index.css`: global styles, Tailwind import, fonts, and theme tokens.
-- `public/`: static assets and SEO files.
-- `tests/`: Vitest + jsdom tests, one file per module group.
+- `src/index.css`: base document styles (`#0B0C0E` canvas, `#F3EFE6` text).
+- `public/`: static assets, real screenshots, resume, OG image, sitemap, robots, and the SPA fallback.
+- `tests/`: Vitest + jsdom tests.
 
 ## Conventions
 
-- Components are `render*(): string` functions; mount them with `mountHtml`. Never build DOM with `document.createElement` when a template string reads better.
-- Interpolated data must go through `escapeHtml`.
-- Keep portfolio content in `Utilities/data/` when practical instead of hardcoding it into components.
-- Use Tailwind utility classes and the theme tokens defined in `src/index.css`.
-- Preserve the quiet editorial style of the site: cream background, black text, restrained accent color, serif display typography.
-- Keep changes scoped; avoid unrelated refactors or generated churn.
-- Run `npm run lint`, `npm run test`, and `npm run build` after meaningful code changes.
+- Each page module exports a `render*(): string` function that returns `<style>${css}</style>` plus its markup. Mount with `mountHtml`; there is no bind step.
+- Page CSS lives beside its page module and is imported with `?inline`. It is global while that page is mounted; keep selectors inside the page's own design and do not rely on styles from another page.
+- Copy and layout live in the page modules. Keep the proof facts real: 15+ production apps, 8+ App Store releases, and the named live apps. Do not invent clients, quotes, prices, timelines, or guarantees.
+- The shared identity is **On Device**: graphite canvas, warm bone type, one chartreuse action accent, Gabarito display, Instrument Sans body, DM Mono metadata. Real screenshots carry their own app colours.
+- One primary buyer per page. The home page sells The First Release to founders; the footer is the only doorway to The Product Engineer. Keep it that way unless positioning changes.
+- Every animation must degrade under `prefers-reduced-motion: reduce`. Content is visible at load; entrance animations finish quickly and never gate content.
+- Keep changes scoped. Run `npm run lint`, `npm run test`, and `npm run build` after meaningful changes.
 
 ## Analytics
 
@@ -47,7 +47,7 @@ No UI framework — the DOM is rendered from plain HTML template strings and wir
 
 ## Notes
 
-- The app uses history-based routing, with routes for `/` and `/apps/:id`.
+- Routes are `/` and `/product-engineer`; any other path renders the not-found page. App detail routes are gone; proof cards link to the live App Store listings or demo.
 - `public/404.html` is an SPA fallback for GitHub Pages: it stashes the deep-link path in `sessionStorage` and `index.html` restores it via `history.replaceState`.
-- The Vite dev server may move to another port if `5173` is already in use.
-- A globally exported `NODE_ENV=production` makes Vite treat even the dev server as a production build, so `import.meta.env.DEV` is false and the dev-only motion toggle never mounts.
+- Same-page `#` anchors are not intercepted by the router, so native smooth scrolling works. Cross-route links remount the page, then scroll to the top or to the target hash.
+- Fonts are self-hosted through Fontsource (`@fontsource/gabarito`, `@fontsource/instrument-sans`, `@fontsource/dm-mono`).
