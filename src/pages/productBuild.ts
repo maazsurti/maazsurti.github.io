@@ -40,7 +40,7 @@ const body = `
         </p>
       </div>
 
-      <div class="stage rise rise-3" aria-label="The Product Build package">
+      <div class="stage rise rise-3" aria-label="The Product Build package with a real shipped app on a phone">
         <div class="stage-frame" aria-hidden="true"></div>
 
         <div class="box" aria-hidden="true">
@@ -57,7 +57,46 @@ const body = `
           </div>
         </div>
 
-
+        <div class="phone">
+          <div class="frame">
+            <svg class="mock-ui" viewBox="0 0 322 696" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Generic mobile product interface mockup">
+              <rect width="322" height="696" fill="#F1EEE6"/>
+              <rect x="22" y="30" width="38" height="8" rx="4" fill="#111308"/>
+              <rect x="244" y="30" width="54" height="8" rx="4" fill="#B8B2A5"/>
+              <rect x="22" y="68" width="132" height="18" rx="6" fill="#111308"/>
+              <rect x="22" y="96" width="74" height="8" rx="4" fill="#B8B2A5"/>
+              <rect x="22" y="128" width="278" height="124" rx="22" fill="#111308"/>
+              <rect x="44" y="150" width="72" height="9" rx="4.5" fill="#D6FF4B"/>
+              <rect x="44" y="176" width="130" height="18" rx="6" fill="#F1EEE6"/>
+              <rect x="44" y="206" width="92" height="8" rx="4" fill="#777368"/>
+              <circle cx="260" cy="188" r="23" fill="#1E2024"/>
+              <path d="M252 188h16m-8-8v16" stroke="#D6FF4B" stroke-width="3" stroke-linecap="round"/>
+              <rect x="22" y="274" width="134" height="110" rx="18" fill="#E4DFD2"/>
+              <rect x="166" y="274" width="134" height="110" rx="18" fill="#E4DFD2"/>
+              <rect x="38" y="292" width="38" height="38" rx="11" fill="#D6FF4B"/>
+              <rect x="38" y="344" width="76" height="10" rx="5" fill="#111308"/>
+              <rect x="38" y="362" width="50" height="7" rx="3.5" fill="#8E887B"/>
+              <rect x="182" y="292" width="38" height="38" rx="11" fill="#111308"/>
+              <rect x="182" y="344" width="76" height="10" rx="5" fill="#111308"/>
+              <rect x="182" y="362" width="50" height="7" rx="3.5" fill="#8E887B"/>
+              <rect x="22" y="406" width="278" height="62" rx="16" fill="#FAF8F2" stroke="#DCD6C9"/>
+              <circle cx="48" cy="437" r="13" fill="#D6FF4B"/>
+              <rect x="72" y="426" width="92" height="9" rx="4.5" fill="#111308"/>
+              <rect x="72" y="442" width="58" height="7" rx="3.5" fill="#8E887B"/>
+              <rect x="248" y="430" width="30" height="14" rx="7" fill="#E4DFD2"/>
+              <rect x="22" y="478" width="278" height="62" rx="16" fill="#FAF8F2" stroke="#DCD6C9"/>
+              <circle cx="48" cy="509" r="13" fill="#111308"/>
+              <rect x="72" y="498" width="112" height="9" rx="4.5" fill="#111308"/>
+              <rect x="72" y="514" width="70" height="7" rx="3.5" fill="#8E887B"/>
+              <rect x="248" y="502" width="30" height="14" rx="7" fill="#E4DFD2"/>
+              <rect x="22" y="612" width="278" height="62" rx="24" fill="#111308"/>
+              <circle cx="58" cy="643" r="7" fill="#D6FF4B"/>
+              <circle cx="126" cy="643" r="7" fill="#55574F"/>
+              <circle cx="194" cy="643" r="7" fill="#55574F"/>
+              <circle cx="262" cy="643" r="7" fill="#55574F"/>
+            </svg>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -123,6 +162,44 @@ const body = `
             <h3>A real app when mobile matters</h3>
             <p>When an app makes the product better, I build a proper iPhone app, not a shrunk-down website. When it doesn’t, we leave it out.</p>
             <p class="tile-spec">Optional, not assumed<br>Built for real use</p>
+          </div>
+          <div class="mini-phone" aria-hidden="true">
+            <div class="frame"><svg class="mock-ui" viewBox="0 0 322 696" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Generic mobile product interface mockup">
+              <rect width="322" height="696" fill="#F1EEE6"/>
+              <rect x="22" y="30" width="38" height="8" rx="4" fill="#111308"/>
+              <rect x="244" y="30" width="54" height="8" rx="4" fill="#B8B2A5"/>
+              <rect x="22" y="68" width="132" height="18" rx="6" fill="#111308"/>
+              <rect x="22" y="96" width="74" height="8" rx="4" fill="#B8B2A5"/>
+              <rect x="22" y="128" width="278" height="124" rx="22" fill="#111308"/>
+              <rect x="44" y="150" width="72" height="9" rx="4.5" fill="#D6FF4B"/>
+              <rect x="44" y="176" width="130" height="18" rx="6" fill="#F1EEE6"/>
+              <rect x="44" y="206" width="92" height="8" rx="4" fill="#777368"/>
+              <circle cx="260" cy="188" r="23" fill="#1E2024"/>
+              <path d="M252 188h16m-8-8v16" stroke="#D6FF4B" stroke-width="3" stroke-linecap="round"/>
+              <rect x="22" y="274" width="134" height="110" rx="18" fill="#E4DFD2"/>
+              <rect x="166" y="274" width="134" height="110" rx="18" fill="#E4DFD2"/>
+              <rect x="38" y="292" width="38" height="38" rx="11" fill="#D6FF4B"/>
+              <rect x="38" y="344" width="76" height="10" rx="5" fill="#111308"/>
+              <rect x="38" y="362" width="50" height="7" rx="3.5" fill="#8E887B"/>
+              <rect x="182" y="292" width="38" height="38" rx="11" fill="#111308"/>
+              <rect x="182" y="344" width="76" height="10" rx="5" fill="#111308"/>
+              <rect x="182" y="362" width="50" height="7" rx="3.5" fill="#8E887B"/>
+              <rect x="22" y="406" width="278" height="62" rx="16" fill="#FAF8F2" stroke="#DCD6C9"/>
+              <circle cx="48" cy="437" r="13" fill="#D6FF4B"/>
+              <rect x="72" y="426" width="92" height="9" rx="4.5" fill="#111308"/>
+              <rect x="72" y="442" width="58" height="7" rx="3.5" fill="#8E887B"/>
+              <rect x="248" y="430" width="30" height="14" rx="7" fill="#E4DFD2"/>
+              <rect x="22" y="478" width="278" height="62" rx="16" fill="#FAF8F2" stroke="#DCD6C9"/>
+              <circle cx="48" cy="509" r="13" fill="#111308"/>
+              <rect x="72" y="498" width="112" height="9" rx="4.5" fill="#111308"/>
+              <rect x="72" y="514" width="70" height="7" rx="3.5" fill="#8E887B"/>
+              <rect x="248" y="502" width="30" height="14" rx="7" fill="#E4DFD2"/>
+              <rect x="22" y="612" width="278" height="62" rx="24" fill="#111308"/>
+              <circle cx="58" cy="643" r="7" fill="#D6FF4B"/>
+              <circle cx="126" cy="643" r="7" fill="#55574F"/>
+              <circle cx="194" cy="643" r="7" fill="#55574F"/>
+              <circle cx="262" cy="643" r="7" fill="#55574F"/>
+            </svg></div>
           </div>
         </article>
 
@@ -224,6 +301,9 @@ const body = `
 
       <div class="receipts-grid">
         <article class="proof-card pc-slate">
+          <div class="pc-media pc-media-left">
+            <img src="/screenshots/slate/2.jpg" alt="Slate transactions screen showing today's sales item by item" width="320" height="696" loading="lazy">
+          </div>
           <span class="tile__arrow" aria-hidden="true">↗</span>
           <div class="pc-body">
             <p class="rc-meta">Accounting · 2026 · Live demo</p>
@@ -234,6 +314,9 @@ const body = `
         </article>
 
         <article class="proof-card pc-onward">
+          <div class="pc-media pc-media-right">
+            <img class="img-promo" src="/screenshots/swifthaul/3.jpg" alt="Onward tracking screen showing a live delivery moving on a city map" width="322" height="696" loading="lazy">
+          </div>
           <span class="tile__arrow" aria-hidden="true">↗</span>
           <div class="pc-body">
             <p class="rc-meta">Logistics · 2024 · Live on the App Store</p>
@@ -244,6 +327,9 @@ const body = `
         </article>
 
         <article class="proof-card pc-bloom">
+          <div class="pc-media pc-media-left">
+            <img src="/screenshots/loopmarket/3.jpg" alt="Second Bloom search and category filter screen for the marketplace" width="320" height="696" loading="lazy">
+          </div>
           <span class="tile__arrow" aria-hidden="true">↗</span>
           <div class="pc-body">
             <p class="rc-meta">Marketplace · 2024 · Live on the App Store</p>
@@ -254,6 +340,9 @@ const body = `
         </article>
 
         <article class="proof-card pc-plus">
+          <div class="pc-media pc-media-right">
+            <img src="/screenshots/gatherly/2.jpg" alt="Plus One event detail screen with guest attendance counts and a contact list" width="322" height="696" loading="lazy">
+          </div>
           <span class="tile__arrow" aria-hidden="true">↗</span>
           <div class="pc-body">
             <p class="rc-meta">Events · 2025 · Live on the App Store</p>

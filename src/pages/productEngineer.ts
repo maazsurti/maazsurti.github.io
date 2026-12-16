@@ -45,6 +45,31 @@ const body = `
           <div class="spec-row"><dt>LOCATION</dt><dd>Remote or hybrid</dd></div>
           <div class="spec-row"><dt>STATUS</dt><dd><span class="ok">●</span> Open to product engineering roles</dd></div>
         </dl>
+        <div class="spec-shots">
+          <figure><svg viewBox="0 0 160 172" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="160" height="172" fill="#F1EEE6"/>
+            <rect x="14" y="16" width="42" height="8" rx="4" fill="#111308"/>
+            <rect x="14" y="38" width="132" height="58" rx="14" fill="#111308"/>
+            <rect x="28" y="52" width="46" height="7" rx="3.5" fill="#D6FF4B"/>
+            <rect x="28" y="68" width="80" height="10" rx="4" fill="#F1EEE6"/>
+            <rect x="14" y="108" width="62" height="46" rx="12" fill="#E1DCD0"/>
+            <rect x="84" y="108" width="62" height="46" rx="12" fill="#E1DCD0"/>
+            <rect x="26" y="122" width="24" height="24" rx="8" fill="#D6FF4B"/>
+            <rect x="96" y="122" width="24" height="24" rx="8" fill="#111308"/>
+          </svg><figcaption>CUSTOMER APP</figcaption></figure>
+          <figure><svg viewBox="0 0 160 172" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="160" height="172" fill="#15181C"/>
+            <rect x="14" y="16" width="44" height="7" rx="3.5" fill="#F3EFE6"/>
+            <rect x="14" y="36" width="132" height="42" rx="12" fill="#1F2328"/>
+            <rect x="26" y="48" width="34" height="8" rx="4" fill="#D6FF4B"/>
+            <rect x="26" y="62" width="70" height="6" rx="3" fill="#777368"/>
+            <rect x="18" y="116" width="18" height="40" rx="5" fill="#3A3E43"/>
+            <rect x="46" y="100" width="18" height="56" rx="5" fill="#D6FF4B"/>
+            <rect x="74" y="126" width="18" height="30" rx="5" fill="#3A3E43"/>
+            <rect x="102" y="92" width="18" height="64" rx="5" fill="#F3EFE6"/>
+            <rect x="130" y="108" width="12" height="48" rx="5" fill="#3A3E43"/>
+          </svg><figcaption>TEAM TOOLS</figcaption></figure>
+        </div>
         <div class="spec-foot"><span>15+ PRODUCTION APPS</span><span>8+ APP STORE RELEASES</span></div>
       </aside>
     </div>
@@ -96,25 +121,29 @@ const body = `
 
       <div class="cases">
         <a class="case" href="https://apps.apple.com/in/app/lorrynow/id6746252731" target="_blank" rel="noopener">
+          <div class="case-img"><img src="/screenshots/swifthaul/2.jpg" alt="Onward logistics booking and tracking screens" width="322" height="696"></div>
           <div class="case-body"><p class="meta">Logistics · SwiftUI · iOS · EN + AR · 2024</p><h3>Onward</h3><p>Built the customer-facing booking, tracking, wallet, and bilingual service flows for a live logistics marketplace. On-demand logistics booking for time-sensitive moves.</p><span class="case-link">Open in App Store</span></div>
         </a>
         <a class="case" href="https://maazsurti.com/slate/" target="_blank" rel="noopener">
+          <div class="case-img"><img src="/screenshots/slate/2.jpg" alt="Slate accounting product screens with inventory and reporting" width="320" height="696"></div>
           <div class="case-body"><p class="meta">Accounting · Flutter · Android · iOS · Web · 2026</p><h3>Slate</h3><p>Built end to end: Flutter app for Android, iOS, and web, a local-first database on drift/SQLite, quick-sale flows, inventory, reporting, customer credit, localization, and an interactive web showcase.</p><span class="case-link">Open live demo</span></div>
         </a>
       </div>
       <div class="cases2">
         <a class="case" href="https://apps.apple.com/in/app/secondhand-souq/id6741193174" target="_blank" rel="noopener">
+          <div class="case-img"><img src="/screenshots/loopmarket/1.jpg" alt="Second Bloom marketplace screens across phone and desktop" width="320" height="696"></div>
           <div class="case-body"><p class="meta">Marketplace · SwiftUI · iOS · macOS · visionOS · 2024</p><h3>Second Bloom</h3><p>Owned a multi-platform SwiftUI marketplace release across iPhone, macOS, and visionOS with localized buyer and seller flows.</p><span class="case-link">Open in App Store</span></div>
         </a>
         <a class="case" href="https://apps.apple.com/us/app/reflex-kuwait/id1640988212" target="_blank" rel="noopener">
+          <div class="case-img"><img src="/screenshots/wellnest/1.jpg" alt="The Oasis member app screens for club services" width="321" height="696"></div>
           <div class="case-body"><p class="meta">Health &amp; Fitness · SwiftUI · UIKit · iOS · EN · 2022</p><h3>The Oasis</h3><p>Delivered a UIKit-based member app that makes club services easier to discover, navigate, and access on mobile.</p><span class="case-link">Open in App Store</span></div>
         </a>
       </div>
 
       <div class="more-row">
-        <a class="more-item" href="https://apps.apple.com/in/app/vite-kuwait/id6755060002" target="_blank" rel="noopener"><span><b>Plus One</b><span>Events · SwiftUI · 2025</span></span></a>
-        <a class="more-item" href="https://apps.apple.com/in/app/fit-habibi/id6736990371" target="_blank" rel="noopener"><span><b>Form</b><span>Health &amp; Fitness · 2024</span></span></a>
-        <a class="more-item" href="https://apps.apple.com/us/app/petbook-kuwait/id6476278399" target="_blank" rel="noopener"><span><b>Milo &amp; Co.</b><span>Pet Services · 2023</span></span></a>
+        <a class="more-item" href="https://apps.apple.com/in/app/vite-kuwait/id6755060002" target="_blank" rel="noopener"><img src="/screenshots/gatherly/1.jpg" alt="Plus One events app screen" width="322" height="696"><span><b>Plus One</b><span>Events · SwiftUI · 2025</span></span></a>
+        <a class="more-item" href="https://apps.apple.com/in/app/fit-habibi/id6736990371" target="_blank" rel="noopener"><img src="/screenshots/motionfit/1.jpg" alt="Form fitness app screen" width="322" height="696"><span><b>Form</b><span>Health &amp; Fitness · 2024</span></span></a>
+        <a class="more-item" href="https://apps.apple.com/us/app/petbook-kuwait/id6476278399" target="_blank" rel="noopener"><img src="/screenshots/pawline/1.jpg" alt="Milo and Co. pet services app screen" width="322" height="696"><span><b>Milo &amp; Co.</b><span>Pet Services · 2023</span></span></a>
       </div>
     </div>
   </section>
