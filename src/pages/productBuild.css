@@ -27,8 +27,8 @@ section{scroll-margin-top:118px}
 
 /* Floating pill nav */
 .nav-shell{position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:80;width:min(1240px,calc(100% - 32px))}
-.nav-shell lg-panel.nav{display:block;position:relative;width:100%;border-radius:36px;color:var(--bone);--lg-tint:rgb(18 20 24 / .5);--lg-tint-strong:rgb(18 20 24 / .68);--lg-on-glass:#f3efe6;--lg-text:#f3efe6;--lg-shadow-1:0 14px 40px rgb(0 0 0 / .4);--lg-fallback:blur(22px) saturate(170%)}
-.nav-shell lg-panel.nav:not(:defined){display:flex;align-items:center;gap:16px;padding:10px 12px 10px 16px;background:rgba(18,20,24,.72);border:1px solid var(--line);border-radius:36px;-webkit-backdrop-filter:blur(22px) saturate(170%);backdrop-filter:blur(22px) saturate(170%)}
+.nav-shell lg-panel.nav{display:block;position:relative;width:100%;border-radius:36px;color:var(--bone);--lg-tint:rgb(18 20 24 / .82);--lg-tint-strong:rgb(18 20 24 / .92);--lg-on-glass:#f3efe6;--lg-text:#f3efe6;--lg-shadow-1:0 14px 40px rgb(0 0 0 / .4);--lg-fallback:blur(24px) saturate(160%)}
+.nav-shell lg-panel.nav:not(:defined){display:flex;align-items:center;gap:16px;padding:10px 12px 10px 16px;background:rgba(18,20,24,.86);border:1px solid var(--line);border-radius:36px;-webkit-backdrop-filter:blur(24px) saturate(160%);backdrop-filter:blur(24px) saturate(160%)}
 .nav .lg-panel__body{display:flex;align-items:center;gap:16px;width:100%;padding:10px 12px 10px 16px}
 .wordmark{display:flex;align-items:center;gap:11px;text-decoration:none;min-height:44px}
 .mark{display:grid;place-items:center;width:34px;height:34px;flex:none;border-radius:10px;background:var(--accent);color:var(--ink);font-family:"DM Mono",monospace;font-size:12px;font-weight:500}
@@ -246,7 +246,7 @@ h1 .accent-dot{color:var(--accent)}
 .footer-links a{font-family:"DM Mono",monospace;font-size:11.5px;font-weight:500;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);text-decoration:none;padding:14px 12px;transition:color .18s ease}
 .footer-links a:hover{color:var(--accent)}
 .footer-bottom{margin-top:36px;padding-top:22px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between;font-family:"DM Mono",monospace;font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
-.footer-bottom a{color:var(--faint);text-decoration:none;border-bottom:1px solid var(--line2);padding-bottom:2px}
+.footer-bottom a{display:inline-flex;align-items:center;min-height:44px;color:var(--faint);text-decoration:none;border-bottom:1px solid var(--line2)}
 .footer-bottom a:hover{color:var(--accent)}
 
 /* Entrance */
@@ -364,7 +364,7 @@ h1 .accent-dot{color:var(--accent)}
   .rc-impact{font-size:13.5px;line-height:1.45;margin-top:7px}
   .rc-chips{gap:4px;margin-top:9px}
   .rc-chip{font-size:8px;padding:4px 7px;letter-spacing:.02em}
-  .rc-link{padding-top:10px;font-size:13px;text-underline-offset:3px}
+  .rc-link{min-height:44px;padding-top:10px;font-size:13px;text-underline-offset:3px}
 
   .ship-row{gap:18px;margin-top:0}
   .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
@@ -388,14 +388,23 @@ h1 .accent-dot{color:var(--accent)}
   .final-tile p{font-size:15.5px;line-height:1.5;margin-top:12px}
   .final-ctas{margin-top:22px;gap:10px}
   .final-ctas .btn{flex:1 1 100%;min-height:50px}
-  .final-email{flex:1 1 100%;text-align:center;font-size:13px;padding:8px 2px}
+  .final-email{flex:1 1 100%;min-height:44px;text-align:center;font-size:13px;padding:8px 2px}
 
   .site-footer{margin-top:52px;padding:34px 0 24px}
   .footer-top{gap:14px}
   .footer-line{font-size:14px}
   .footer-links{gap:0 4px}
-  .footer-links a{padding:10px 6px;font-size:10px;letter-spacing:.04em}
+  .footer-links a{display:inline-flex;align-items:center;min-height:44px;padding:10px 6px;font-size:10px;letter-spacing:.04em}
   .footer-bottom{margin-top:18px;padding-top:14px;font-size:9.5px;gap:6px 16px}
+}
+
+@media (max-width:329px){
+  .nav-shell lg-panel.nav:not(:defined),.nav .lg-panel__body{gap:8px;padding:10px 10px 8px 12px}
+  .wordmark{gap:8px}
+  .mark{width:32px;height:32px}
+  .wm-name{font-size:13.5px}
+  .wm-by{font-size:8px;letter-spacing:.14em}
+  .nav-cta{padding:0 12px;font-size:12.5px}
 }
 
 @media (prefers-reduced-motion:reduce){

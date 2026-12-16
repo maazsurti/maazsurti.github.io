@@ -24,9 +24,9 @@ const body = `
     <div class="wrap hero-in">
       <div class="rise">
         <p class="eyebrow"><span class="pill"><span class="dot" aria-hidden="true"></span>Open to product engineering roles</span></p>
-        <p class="hero-label">Full-Stack Product Engineer · From scope to launch</p>
+        <p class="hero-label">From first scope to launch</p>
         <h1>Your roadmap needs a product engineer<span class="accent-dot">.</span></h1>
-        <p class="hero-sub">I’m Maaz Surti, a full-stack product engineer. I take a feature from rough idea through the interface, the systems behind it, and release, then stay for the next one. <strong>15+ production apps. 8+ App Store releases.</strong></p>
+        <p class="hero-sub">I take your next feature or release from rough idea through the interface, the systems behind it, and launch, then stay for the next one. <strong>15+ production apps. 8+ App Store releases.</strong></p>
         <div class="ctas">
           <a class="btn btn-white btn-arrow" href="mailto:hello@maazsurti.com?subject=Role%20brief%20%E2%80%94%20full-stack%20product%20engineer">Send a role brief</a>
           <a class="btn btn-ghostw" href="#receipts">See the receipts</a>
@@ -38,12 +38,11 @@ const body = `
         <div class="spec-head"><b>THE HIRE</b><span>SPEC 01</span></div>
         <dl style="margin:0">
           <div class="spec-row"><dt>ROLE</dt><dd>Full-Stack Product Engineer</dd></div>
-          <div class="spec-row"><dt>BUILDS</dt><dd>End-to-end product delivery</dd></div>
           <div class="spec-row"><dt>OWNS</dt><dd>Product architecture → build → launch</dd></div>
           <div class="spec-row"><dt>STACK</dt><dd>Web · iOS · React Native · Flutter · APIs</dd></div>
           <div class="spec-row"><dt>ENGAGEMENT</dt><dd>Full-time or contract</dd></div>
           <div class="spec-row"><dt>LOCATION</dt><dd>Remote or hybrid</dd></div>
-          <div class="spec-row"><dt>STATUS</dt><dd><span class="ok">●</span> Open to product engineering roles</dd></div>
+          <div class="spec-row"><dt>STATUS</dt><dd><span class="ok">●</span> Open to new engagements</dd></div>
         </dl>
         <div class="spec-shots">
           <figure><svg viewBox="0 0 160 172" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
@@ -84,19 +83,19 @@ const body = `
         <article class="role-a">
           <p class="tag">Ownership</p>
           <h3>One person with the full picture.</h3>
-          <p>Every layer of the product sits with one engineer, from what customers use to the systems behind it. Decisions stay consistent, and there’s one person to ask when something needs to change.</p>
+          <p>The customer experience, internal tools, and systems behind them sit with one engineer. Decisions stay consistent, and there is one person to ask when the roadmap changes.</p>
         </article>
         <article class="role-dark">
           <p class="tag">Release system</p>
           <p class="big">Releases measured in days,<br>not weeks.</p>
-          <p>At Raw Code Developers I introduced Fastlane and GitHub Actions workflows that took releases from week-scale handoffs to day-scale shipping. Builds, signing, and submission run as routine.</p>
+          <p>At Raw Code Developers I introduced one release pipeline for builds, signing, and App Store submission. It turned week-scale handoffs into routine, day-scale shipping.</p>
         </article>
       </div>
       <div class="role-row2">
         <article class="role-sm">
           <p class="tag">Range</p>
           <h3>Mobile depth, full-stack range.</h3>
-          <p>15+ production apps and 8+ App Store releases set my baseline. I bring the same standard to whatever layer the product needs next.</p>
+          <p>15+ production apps and 8+ App Store releases set my baseline. I bring the same standard to the web surfaces, internal tools, and APIs the product needs next.</p>
         </article>
         <article class="role-sm">
           <p class="tag">Markets</p>
@@ -122,17 +121,17 @@ const body = `
       <div class="cases">
         <a class="case" href="https://apps.apple.com/in/app/lorrynow/id6746252731" target="_blank" rel="noopener">
           <div class="case-img"><img src="/screenshots/swifthaul/2.jpg" alt="Onward logistics booking and tracking screens" width="322" height="696"></div>
-          <div class="case-body"><p class="meta">Logistics · SwiftUI · iOS · EN + AR · 2024</p><h3>Onward</h3><p>Built the customer-facing booking, tracking, wallet, and bilingual service flows for a live logistics marketplace. On-demand logistics booking for time-sensitive moves.</p><span class="case-link">Open in App Store</span></div>
+          <div class="case-body"><p class="meta">Logistics · SwiftUI · iOS · EN + AR · 2024</p><h3>Onward</h3><p>Built the customer-facing booking, tracking, wallet, and bilingual service flows for a live on-demand logistics marketplace serving time-sensitive moves.</p><span class="case-link">Open in App Store</span></div>
         </a>
         <a class="case" href="https://maazsurti.com/slate/" target="_blank" rel="noopener">
           <div class="case-img"><img src="/screenshots/slate/2.jpg" alt="Slate accounting product screens with inventory and reporting" width="320" height="696"></div>
-          <div class="case-body"><p class="meta">Accounting · Flutter · Android · iOS · Web · 2026</p><h3>Slate</h3><p>Built end to end: Flutter app for Android, iOS, and web, a local-first database on drift/SQLite, quick-sale flows, inventory, reporting, customer credit, localization, and an interactive web showcase.</p><span class="case-link">Open live demo</span></div>
+          <div class="case-body"><p class="meta">Accounting · Flutter · Android · iOS · Web · 2026</p><h3>Slate</h3><p>Built end to end: a Flutter app for Android, iOS, and web, a local-first SQLite database, quick-sale and inventory flows, reporting, customer credit, localization, and an interactive web showcase.</p><span class="case-link">Open live demo</span></div>
         </a>
       </div>
       <div class="cases2">
         <a class="case" href="https://apps.apple.com/in/app/secondhand-souq/id6741193174" target="_blank" rel="noopener">
           <div class="case-img"><img src="/screenshots/loopmarket/1.jpg" alt="Second Bloom marketplace screens across phone and desktop" width="320" height="696"></div>
-          <div class="case-body"><p class="meta">Marketplace · SwiftUI · iOS · macOS · visionOS · 2024</p><h3>Second Bloom</h3><p>Owned a multi-platform SwiftUI marketplace release across iPhone, macOS, and visionOS with localized buyer and seller flows.</p><span class="case-link">Open in App Store</span></div>
+          <div class="case-body"><p class="meta">Marketplace · SwiftUI · iOS · macOS · visionOS · 2024</p><h3>Second Bloom</h3><p>Owned a multi-platform SwiftUI marketplace release across iPhone, macOS, and visionOS, with localized buyer and seller flows.</p><span class="case-link">Open in App Store</span></div>
         </a>
         <a class="case" href="https://apps.apple.com/us/app/reflex-kuwait/id1640988212" target="_blank" rel="noopener">
           <div class="case-img"><img src="/screenshots/wellnest/1.jpg" alt="The Oasis member app screens for club services" width="321" height="696"></div>
@@ -153,7 +152,7 @@ const body = `
       <div>
         <p class="kicker">Stack</p>
         <h2>Plug into the stack you already have.</h2>
-        <p class="lede">What I work with, grouped by layer: front end, back end, release, and working mode.</p>
+        <p class="lede">What I work with, from interfaces and APIs to release, localization, and working mode.</p>
         <p class="compat-note">I work inside an existing product team, or as the single engineer who picks up the whole build.</p>
       </div>
       <div class="spec-table" role="table" aria-label="Stack specifications">

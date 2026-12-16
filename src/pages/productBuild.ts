@@ -440,7 +440,7 @@ const body = `
         <a href="https://github.com/maazsurti" target="_blank" rel="noopener">GitHub</a>
         <a href="https://linkedin.com/in/maazsurti" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://maazsurti.com/resume.pdf" target="_blank" rel="noopener">Resume</a>
-        <a href="/product-engineer">Hiring a product engineer? Meet The Product Engineer →</a>
+        <a href="/product-engineer">Hiring a product engineer? Meet The Product Engineer&nbsp;→</a>
       </nav>
     </div>
     <div class="footer-bottom">
