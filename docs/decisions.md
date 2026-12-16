@@ -4,7 +4,7 @@ Why the current site is built the way it is.
 
 ## Productized offer site, not a resume
 
-**Decision:** The site sells two productized offers. The home page (`/`) is **The Product Build**, a whole-product build for founders. The reserve offer (`/product-engineer`) is **The Product Engineer**, a full-stack hire for companies, linked only from the footer.
+**Decision:** The site sells two productized offers. The home page (`/`) is **Launchsmith**, a whole-product build for founders. The reserve offer (`/product-engineer`) is **The Product Engineer**, a full-stack hire for companies, linked only from the footer.
 
 **Why:** Founders and hiring teams buy different things. Leading with one buyer keeps the promise concrete; the footer keeps the second lane available without diluting the hero.
 
@@ -76,6 +76,6 @@ Why the current site is built the way it is.
 
 **Decision:** The header, hero, and the section directly below the hero carry no real app screenshots. Device mockups and SVG mock UI carry those regions; real app screenshots are reserved for proof and case-study sections.
 
-**Why:** The top of the page sells The Product Build as a flexible product engagement, not a mobile-only gallery. Real screenshots remain as evidence where proof belongs.
+**Why:** The top of the page sells Launchsmith as a flexible product engagement, not a mobile-only gallery. Real screenshots remain as evidence where proof belongs.
 
 **Consequences / constraints:** Keep the phone and tile mockups built from CSS and inline SVG. Do not reintroduce `<img>` app screenshots in the top regions. Keep mockup corner radii concentric (outer radius − padding − 1px border) and animate the whole device, never just its screen. `slate/1.jpg` is not used anywhere.

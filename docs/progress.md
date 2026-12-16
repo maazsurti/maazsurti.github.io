@@ -4,7 +4,7 @@ What is built and working.
 
 ## Productized offer site
 
-- `/` renders **The Product Build** for founders: product-box and phone hero, capability tiles, four-step build, proof cards with real app screenshots, founder Q&A, and contact CTA.
+- `/` renders **Launchsmith** for founders: product-box and phone hero, capability tiles, four-step build, proof cards with real app screenshots, founder Q&A, and contact CTA.
 - Home copy is founder-facing and flexible: no stack names, CI tools, language tags, or API vocabulary, and no fixed four-part package. Tiles describe what the product may need, with mobile framed as optional. Technical detail lives on `/product-engineer`.
 - Top regions carry no real app screenshots: the hero phone, tile phone, and Product Engineer spec strip use inline SVG mock UI inside device/panel mockups. Proof and case-study sections keep real app screenshots and live links. `slate/1.jpg` is unused.
 - Device mockups are concentric: hero phone outer 28px, padding 9px, border 1px, frame 18px (mobile 20 / 6 / 1 / 13); tile phone 14 / 5 / 1 / 8. Hover lifts the whole device, not its screen.

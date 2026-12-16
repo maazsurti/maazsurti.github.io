@@ -28,7 +28,7 @@ The app is plain TypeScript plus jQuery. There is no component framework and no 
 ## Links between offers
 
 - The home page footer contains the only link to `/product-engineer`: "Hiring a product engineer? Meet The Product Engineer →".
-- The reserve page footer contains the link back to `/`: "Building a product? Meet The Product Build →".
+- The reserve page footer contains the link back to `/`: "Building a product? Meet Launchsmith →".
 - Both are standard same-origin anchors, so the router handles them; they are also deep-linkable through the 404 fallback.
 
 ## Styling

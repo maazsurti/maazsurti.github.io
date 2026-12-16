@@ -4,7 +4,7 @@
 
 This is a vanilla TypeScript + jQuery site built with Vite. Pages are rendered from HTML template strings with page-specific CSS. No UI framework and no CSS framework.
 
-The site is productized, not a resume. `/` is **The Product Build**, a whole-product build for founders. `/product-engineer` is **The Product Engineer**, a full-stack hire offer for companies and the reserve offer. Each page links to the other from its footer.
+The site is productized, not a resume. `/` is **Launchsmith**, a whole-product build for founders. `/product-engineer` is **The Product Engineer**, a full-stack hire offer for companies and the reserve offer. Each page links to the other from its footer.
 
 ## Commands
 
@@ -19,7 +19,7 @@ The site is productized, not a resume. `/` is **The Product Build**, a whole-pro
 
 - `src/main.ts`: entry point — loads fonts and base CSS, starts the router, renders the matched route, resets scroll, starts analytics.
 - `src/router.ts`: history-API routes (`/`, `/product-engineer`, not-found); intercepts same-origin links but leaves same-page hash anchors to the browser.
-- `src/pages/productBuild.ts` / `.css`: **The Product Build** home page.
+- `src/pages/productBuild.ts` / `.css`: **Launchsmith** home page.
 - `src/pages/productEngineer.ts` / `.css`: **The Product Engineer** reserve page.
 - `src/pages/notFound.ts`: not-found page.
 - `public/liquidglass/`: self-hosted MIT copies of `gentpan/liquidglass` (`components.js`, `liquid-glass.js`, `LICENSE`) used for the Liquid Glass header.
@@ -41,7 +41,7 @@ The site is productized, not a resume. `/` is **The Product Build**, a whole-pro
 - Real app screenshots belong only in the proof/case-study sections. The header, hero, and the section directly below the hero use device mockups with inline SVG mock UI instead. Do not put app screenshots in those top regions.
 - Device mock corner radii are concentric: inner frame radius = outer radius − padding − border. Hero phone: outer 28px, padding 9px, frame 18px (mobile: 20 / 6 / 13). Tile phone: 14 / 5 / 8. Hover lifts the whole device; never scale only its screen.
 - Keep the mobile bento: inside tiles, build steps, and stats use compact two-column grids at phone width; proof cards stay horizontal image-and-copy cards. Do not collapse the page into a single narrow stack.
-- One primary buyer per page. The home page sells The Product Build to founders; the footer is the only doorway to The Product Engineer. Keep it that way unless positioning changes.
+- One primary buyer per page. The home page sells Launchsmith to founders; the footer is the only doorway to The Product Engineer. Keep it that way unless positioning changes.
 - Every animation must degrade under `prefers-reduced-motion: reduce`. Content is visible at load; entrance animations finish quickly and never gate content.
 - The fixed header overlaps page content unless the hero clears it: home hero and Product Engineer `.hero-in` both need top padding for the wrapped mobile header (about 160px at 390px).
 - Keep changes scoped. Run `npm run lint`, `npm run test`, and `npm run build` after meaningful changes.

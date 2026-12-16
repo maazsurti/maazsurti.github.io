@@ -2,8 +2,8 @@
 
 Glossary for the portfolio site.
 
-## The Product Build
-The productized build offer on the home page (`/`), sold to founders. One full-stack product engineer scopes and builds the product’s first version, choosing the layers the product actually needs: a customer-facing experience, internal tools, the foundation behind them, and launch. Product name appears as `The Product Build`.
+## Launchsmith
+The productized build offer on the home page (`/`), sold to founders. One full-stack product engineer scopes and builds the product’s first version, choosing the layers the product actually needs: a customer-facing experience, internal tools, the foundation behind them, and launch. Product name appears as `Launchsmith`.
 
 ## The Product Engineer
 The reserve offer on `/product-engineer`, sold to companies. A productized senior hire — Full-Stack Product Engineer — who owns the whole product from roadmap to launch.

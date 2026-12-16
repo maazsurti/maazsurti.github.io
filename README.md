@@ -2,7 +2,7 @@
 
 Productized offer site for Maaz Surti, a full-stack product engineer who builds and launches complete products for founders and companies.
 
-- `/` — **The Product Build**, a product build for founders.
+- `/` — **Launchsmith**, a product build for founders.
 - `/product-engineer` — **The Product Engineer**, a senior hire for companies. Linked from the home footer and back to the home page from its footer.
 
 ## Stack
