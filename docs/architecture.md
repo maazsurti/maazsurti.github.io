@@ -37,7 +37,7 @@ The app is plain TypeScript plus jQuery. There is no component framework and no 
 - The dialog owns its CSS in `src/briefForm.css`, imported once by `src/main.ts`. Fields cover name, email, optional phone and company, offer-specific toggles with a default "Not sure yet", and requirements. Validation is inline and accessible; a duplicate submit is blocked while a POST is in flight.
 - The client posts JSON to the endpoint in `VITE_BRIEF_ENDPOINT`, defaulting to `https://portfolio-brief-form.node-api.workers.dev/api/brief`.
 - `worker/index.ts` is a single POST endpoint. It restricts CORS to the production origin, www, and localhost origins, validates field types, lengths, size, offer, and email syntax, drops honeypot hits, and applies an in-process per-IP throttle.
-- Delivery is one formatted plain-text email to `hello@maazsurti.com` with Reply-To set to the submitter. The Worker opens a TLS SMTP socket to Zoho and authenticates with the Wrangler secret `SMTP_PASS`. No database, KV, D1, inbox, or admin panel stores inquiries; the response is success or error JSON only.
+- Delivery is one branded HTML email with a plain-text alternative to `hello@maazsurti.com` and Reply-To set to the submitter. Both parts escape user input; the HTML uses inline styles and table layout for email-client compatibility. The Worker opens a TLS SMTP socket to Zoho and authenticates with the Wrangler secret `SMTP_PASS`. No database, KV, D1, inbox, or admin panel stores inquiries; the response is success or error JSON only.
 - Deploy with `npm run worker:deploy`; `npm run worker:tail` streams diagnostics. The GitHub Pages site remains a static build.
 
 ## Styling
