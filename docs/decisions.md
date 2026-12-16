@@ -20,7 +20,7 @@ Why the current site is built the way it is.
 
 ## On Device visual system
 
-**Decision:** Graphite canvas, warm bone text, one chartreuse action accent, rounded bento tiles, and a CSS-built product box as the hero object. No app screenshots are rendered for now. Gabarito for display, Instrument Sans for body, DM Mono for metadata.
+**Decision:** Graphite canvas, warm bone text, one chartreuse action accent, rounded bento tiles, and a CSS-built product box plus phone mockups as the hero object. Real app screenshots appear only in proof and case-study sections. Gabarito for display, Instrument Sans for body, DM Mono for metadata.
 
 **Why:** It makes the work look like a product a buyer can purchase and keeps the shipped apps central.
 
@@ -66,8 +66,16 @@ Why the current site is built the way it is.
 
 ## Compact bento on phones
 
-**Decision:** At phone width, the bento system stays dense instead of stacking every tile: inside tiles and steps become two-column grids, stats become a three-column row, proof cards stay compact typographic cards, and the header wraps to two rows with a short CTA label.
+**Decision:** At phone width, the bento system stays dense instead of stacking every tile: inside tiles and steps become two-column grids, stats become a three-column row, proof cards stay horizontal image-and-copy cards, and the header wraps to two rows with a short CTA label.
 
 **Why:** The first mobile pass stacked full-width visuals and cards into a page over 12,000px tall. Two-column bento groups and compact proof cards keep the product-showroom character while cutting the page roughly in half.
 
 **Consequences / constraints:** Check both pages at 390px after layout edits; maintain 44px touch targets and zero horizontal overflow.
+
+## Screenshot boundaries and device mockups
+
+**Decision:** The header, hero, and the section directly below the hero carry no real app screenshots. Device mockups and SVG mock UI carry those regions; real app screenshots are reserved for proof and case-study sections.
+
+**Why:** The top of the page sells The Product Build as a flexible product engagement, not a mobile-only gallery. Real screenshots remain as evidence where proof belongs.
+
+**Consequences / constraints:** Keep the phone and tile mockups built from CSS and inline SVG. Do not reintroduce `<img>` app screenshots in the top regions. Keep mockup corner radii concentric (outer radius − padding − 1px border) and animate the whole device, never just its screen. `slate/1.jpg` is not used anywhere.

@@ -38,8 +38,9 @@ The app is plain TypeScript plus jQuery. There is no component framework and no 
 - The header is a **Liquid Glass** surface using the self-hosted `gentpan/liquidglass` module (`public/liquidglass/components.js` and `liquid-glass.js`, MIT). The module is loaded at runtime from `src/main.ts`; until it upgrades, the fallback CSS renders a frosted pill. Chromium gets real SVG displacement refraction through `backdrop-filter`; Safari and Firefox use the library's frosted-blur fallback over arbitrary DOM.
 - Home-page copy stays founder-facing: stack names, CI tools, language tags, and API vocabulary belong on `/product-engineer`.
 - Motion is CSS only: short load entrances, hover lift/zoom, press states, and a slow ticker on the home hero. Every page stylesheet includes a `prefers-reduced-motion: reduce` guard.
-- Mobile layout keeps the bento rhythm: inside tiles and build steps switch to compact two-column grids, stats become three columns, and proof cards become compact typographic cards. The fixed header wraps to two rows, and both pages add hero top padding to clear it.
-- No app screenshots are rendered at present. The hero illustration is the CSS-built product box; proof cards are typographic and link out to the live stores or demo. `public/screenshots` is kept for later.
+- Mobile layout keeps the bento rhythm: inside tiles and build steps switch to compact two-column grids, stats become three columns, and proof cards stay horizontal image-and-copy cards. The fixed header wraps to two rows, and both pages add hero top padding to clear it.
+- Real app screenshots render only in the proof/case-study sections and their compact thumbnail rows. The header, hero, and section below the hero use device mockups with inline SVG mock UI instead: hero phone and tile phone use one shared 322:696 SVG, and the Product Engineer spec strip uses two generic SVG shots. `public/screenshots` feeds the lower proof sections.
+- Device mock corners are concentric: outer radius minus padding minus the 1px border equals the frame radius. The hero phone is 28/9/18px (20/6/13 on phones), the tile phone is 14/5/8px. Hover lifts the whole device rather than scaling the screen.
 
 ## Testing
 
