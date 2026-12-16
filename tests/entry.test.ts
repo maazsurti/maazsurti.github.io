@@ -1,11 +1,11 @@
 import { describe, it, expect } from 'vitest'
 
 describe('app entry wiring', () => {
-  it('boots The Product Build, opens the reserve offer, and handles unknown routes', async () => {
+  it('boots Launchsmith, opens the reserve offer, and handles unknown routes', async () => {
     const { navigate } = await import('../src/router')
     await import('../src/main')
 
-    expect(document.title).toBe('The Product Build — Maaz Surti')
+    expect(document.title).toBe('Launchsmith — Maaz Surti')
     expect(document.querySelector('#root h1')?.textContent?.trim()).toBe(
       'You’ve got a product to launch. I’ll build it.'
     )

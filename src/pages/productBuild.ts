@@ -1,23 +1,23 @@
 import { currentYear } from '../dom'
 import css from './productBuild.css?inline'
 
-export const PRODUCT_BUILD_TITLE = 'The Product Build — Maaz Surti'
+export const LAUNCHSMITH_TITLE = 'Launchsmith — Maaz Surti'
 
 const body = `
 <a class="skip" href="#inside">Skip to contents</a>
 
 <header class="nav-shell">
   <lg-panel class="nav" radius="32" refraction="20" bezel="0.7" curvature="3" chroma="0.08" blur="1" specular="0.6" specular-width="1.6" light-angle="-90">
-    <a class="wordmark" href="#top" aria-label="The Product Build by Maaz Surti — back to top">
-      <span class="mark" aria-hidden="true">PB</span>
-      <span class="wm-text"><span class="wm-name">The Product Build</span><span class="wm-by">by Maaz Surti</span></span>
+    <a class="wordmark" href="#top" aria-label="Launchsmith by Maaz Surti — back to top">
+      <span class="mark" aria-hidden="true">LS</span>
+      <span class="wm-text"><span class="wm-name">Launchsmith</span><span class="wm-by">by Maaz Surti</span></span>
     </a>
     <nav class="nav-links" aria-label="Page sections">
       <a href="#inside">Inside</a>
       <a href="#how">How it ships</a>
       <a href="#receipts">Proof</a>
     </nav>
-    <a class="nav-cta" href="mailto:hello@maazsurti.com?subject=The%20Product%20Build%20%E2%80%94%20founder%20build">Start a build</a>
+    <a class="nav-cta" href="mailto:hello@maazsurti.com?subject=Launchsmith%20%E2%80%94%20founder%20build">Start a build</a>
   </lg-panel>
 </header>
 
@@ -30,7 +30,7 @@ const body = `
         <h1 id="hero-title" class="rise rise-2">You’ve got a product to launch. I’ll build it<span class="accent-dot">.</span></h1>
         <p class="lede rise rise-3">I’m Maaz Surti, a full-stack product engineer. I build the product a founder needs to launch, then get it live.</p>
         <div class="hero-ctas rise rise-4">
-          <a class="btn btn--primary" href="mailto:hello@maazsurti.com?subject=The%20Product%20Build%20%E2%80%94%20founder%20build">Start a build</a>
+          <a class="btn btn--primary" href="mailto:hello@maazsurti.com?subject=Launchsmith%20%E2%80%94%20founder%20build">Start a build</a>
           <a class="btn btn--ghost" href="#inside">Open the box <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M6 14l6 6 6-6"/></svg></a>
         </div>
         <p class="hero-proof rise rise-4">
@@ -40,7 +40,7 @@ const body = `
         </p>
       </div>
 
-      <div class="stage rise rise-3" aria-label="The Product Build package with a real shipped app on a phone">
+      <div class="stage rise rise-3" aria-label="Launchsmith product box and phone mockup">
         <div class="stage-frame" aria-hidden="true"></div>
 
         <div class="box" aria-hidden="true">
@@ -48,7 +48,7 @@ const body = `
           <div class="box-band">The whole product, one build</div>
           <div class="box-face">
             <p class="box-kicker">A complete product, built by one engineer</p>
-            <p class="box-title">The Product<br>Build</p>
+            <p class="box-title">Launch<br>smith</p>
             <p class="box-by"><span class="by-name">By Maaz Surti</span><span class="by-role">Full-stack product engineer</span></p>
             <div class="box-pills">
               <span class="pill pill-accent">15+ Production Apps</span>
@@ -417,7 +417,7 @@ const body = `
         <h2 id="final-title">Tell me what you want to launch<span class="accent-dot">.</span></h2>
         <p>One short call to check the fit. If it makes sense, you get a written scope and we start on the first piece of the build.</p>
         <div class="final-ctas">
-          <a class="btn btn--primary" href="mailto:hello@maazsurti.com?subject=The%20Product%20Build%20%E2%80%94%20founder%20build">Start a build</a>
+          <a class="btn btn--primary" href="mailto:hello@maazsurti.com?subject=Launchsmith%20%E2%80%94%20founder%20build">Start a build</a>
           <a class="final-email" href="mailto:hello@maazsurti.com">hello@maazsurti.com</a>
         </div>
       </div>
@@ -429,11 +429,11 @@ const body = `
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-top">
-      <a class="wordmark" href="#top" aria-label="The Product Build by Maaz Surti — back to top">
-        <span class="mark" aria-hidden="true">PB</span>
-        <span class="wm-text"><span class="wm-name">The Product Build</span><span class="wm-by">by Maaz Surti</span></span>
+      <a class="wordmark" href="#top" aria-label="Launchsmith by Maaz Surti — back to top">
+        <span class="mark" aria-hidden="true">LS</span>
+        <span class="wm-text"><span class="wm-name">Launchsmith</span><span class="wm-by">by Maaz Surti</span></span>
       </a>
-      <p class="footer-line">The Product Build by Maaz Surti · Full-Stack Product Engineer · Contract builds, remote or hybrid</p>
+      <p class="footer-line">Launchsmith by Maaz Surti · Full-Stack Product Engineer · Contract builds, remote or hybrid</p>
       <nav class="footer-links" aria-label="Footer links">
         <a href="#inside">Inside</a>
         <a href="#how">How it ships</a>

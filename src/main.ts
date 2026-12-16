@@ -11,13 +11,13 @@ import '@fontsource/dm-mono/500.css'
 import './index.css'
 import { initAnalytics } from './analytics'
 import { mountHtml } from './dom'
-import { PRODUCT_BUILD_TITLE, renderProductBuild } from './pages/productBuild'
+import { LAUNCHSMITH_TITLE, renderProductBuild } from './pages/productBuild'
 import { NOT_FOUND_TITLE, renderNotFound } from './pages/notFound'
 import { PRODUCT_ENGINEER_TITLE, renderProductEngineer } from './pages/productEngineer'
 import { type Route, startRouter } from './router'
 
 const TITLES: Record<Route['name'], string> = {
-  home: PRODUCT_BUILD_TITLE,
+  home: LAUNCHSMITH_TITLE,
   productEngineer: PRODUCT_ENGINEER_TITLE,
   notFound: NOT_FOUND_TITLE,
 }
