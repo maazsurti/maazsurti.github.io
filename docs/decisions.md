@@ -4,7 +4,7 @@ Why the current site is built the way it is.
 
 ## Productized offer site, not a resume
 
-**Decision:** The site sells two productized offers. The home page (`/`) is **The First Release**, a whole-product build for founders. The reserve offer (`/product-engineer`) is **The Product Engineer**, a full-stack hire for companies, linked only from the footer.
+**Decision:** The site sells two productized offers. The home page (`/`) is **The Product Build**, a whole-product build for founders. The reserve offer (`/product-engineer`) is **The Product Engineer**, a full-stack hire for companies, linked only from the footer.
 
 **Why:** Founders and hiring teams buy different things. Leading with one buyer keeps the promise concrete; the footer keeps the second lane available without diluting the hero.
 
@@ -24,7 +24,7 @@ Why the current site is built the way it is.
 
 **Why:** It makes the work look like a product a buyer can purchase and keeps the shipped apps central.
 
-**Consequences / constraints:** Use chartreuse sparingly for primary actions and status; no second brand accent, gradients, glow blobs, glassmorphism, or stock imagery. Include a reduced-motion guard for new motion.
+**Consequences / constraints:** Use chartreuse sparingly for primary actions and status; no second brand accent, gradients, glow blobs, or stock imagery. The Liquid Glass header is the single sanctioned glass surface. Include a reduced-motion guard for new motion.
 
 ## Static pages in TypeScript templates with page-scoped CSS
 
@@ -47,3 +47,27 @@ Why the current site is built the way it is.
 **Why:** Credibility depends on claims that hold up in a hiring or client conversation.
 
 **Consequences / constraints:** Do not add invented clients, quotes, ratings, prices, timelines, or guarantees.
+
+## Liquid Glass header
+
+**Decision:** Both offer pages wrap their primary header in `<lg-panel class="nav">` from the self-hosted `gentpan/liquidglass` library. Assets live in `public/liquidglass/` under its MIT license and load at runtime; the header renders with a CSS fallback until the module upgrades.
+
+**Why:** The brief asked for a faithful Liquid Glass header. The library implements real SVG displacement refraction rather than a plain blur, works without a build step or framework, and leaves the underlying links and buttons in the real DOM.
+
+**Consequences / constraints:** Chromium renders true refraction through `backdrop-filter`; Safari and Firefox fall back to the library's frosted blur over arbitrary page content. Keep the `:not(:defined)` fallback and `.lg-panel__body` layout. Do not add a second glass surface.
+
+## Founder copy avoids implementation detail
+
+**Decision:** Home-page copy talks about outcomes, scope, cost, handover, and proof. Stack names, CI tooling, language tags, and API vocabulary are reserved for the technical reserve page.
+
+**Why:** Founders buy a finished product; they do not evaluate SwiftUI, Fastlane, or GitHub Actions. Those details reassure hiring teams on `/product-engineer`.
+
+**Consequences / constraints:** When editing the home page, do not let implementation words back into the ticker, tiles, steps, proof metadata, stats, or FAQ.
+
+## Compact bento on phones
+
+**Decision:** At phone width, the bento system stays dense instead of stacking every tile: inside tiles and steps become two-column grids, stats become a three-column row, proof cards become horizontal image-and-copy cards, and the header wraps to two rows with a short CTA label.
+
+**Why:** The first mobile pass stacked full-width visuals and cards into a page over 12,000px tall. Two-column bento groups and horizontal proof cards keep the product-showroom character while cutting the page roughly in half.
+
+**Consequences / constraints:** Check both pages at 390px after layout edits; maintain 44px touch targets and zero horizontal overflow.

@@ -6,9 +6,11 @@ How the site is built — rendering, routing, styling, and tests.
 
 The app is plain TypeScript plus jQuery. There is no component framework and no CSS framework.
 
-- `src/pages/firstRelease.ts`, `src/pages/productEngineer.ts`, and `src/pages/notFound.ts` each export a `render*(): string` that returns complete markup for a route.
+- `src/pages/productBuild.ts`, `src/pages/productEngineer.ts`, and `src/pages/notFound.ts` each export a `render*(): string` that returns complete markup for a route.
 - The two offer pages import their CSS with Vite's `?inline` suffix and return `<style>${css}</style>` followed by a static HTML template. The style element is mounted with the page and removed on the next route render, so page CSS is active only while that page is on screen.
 - `src/main.ts` maps each route to a title and render function, calls `mountHtml('#root', html)`, then `resetScroll()`.
+- The header on each offer page is a `<lg-panel class="nav" ...>` inside `header.nav-shell`. The Liquid Glass module moves the header children into `.lg-panel__body`; the page CSS supplies fallback styling for `lg-panel.nav:not(:defined)` and a flex layout for both states.
+- `loadLiquidGlass()` in `src/main.ts` imports `/liquidglass/components.js` only when `ResizeObserver` exists. jsdom tests skip it.
 - `src/dom.ts` wraps jQuery for `mountHtml` and exposes `currentYear`.
 - Fonts are imported in `src/main.ts` from Fontsource packages; `src/index.css` supplies the dark base document styles.
 - Page copy and proof content live in their page modules. The current proof facts are fixed: 15+ production apps, 8+ App Store releases, 5 years of mobile experience, and the named live apps with their store or demo links.
@@ -26,15 +28,18 @@ The app is plain TypeScript plus jQuery. There is no component framework and no 
 ## Links between offers
 
 - The home page footer contains the only link to `/product-engineer`: "Hiring a product engineer? Meet The Product Engineer →".
-- The reserve page footer contains the link back to `/`: "Building a product? Meet The First Release →".
+- The reserve page footer contains the link back to `/`: "Building a product? Meet The Product Build →".
 - Both are standard same-origin anchors, so the router handles them; they are also deep-linkable through the 404 fallback.
 
 ## Styling
 
 - Each offer page carries its own stylesheet beside its module. Shared identity tokens live in both page stylesheets: canvas `#0B0C0E`, elevated surfaces `#121418`/`#15181C`, bone text `#F3EFE6`, muted `#A3A296`, accent `#D6FF4B`, plus semantic tokens for lines and panels.
 - Typography is Gabarito (display), Instrument Sans (body), and DM Mono (metadata), loaded from Fontsource.
-- Motion is CSS only: short load entrances, hover lift/zoom, press states, and an optional slow ticker. Every page stylesheet includes a `prefers-reduced-motion: reduce` guard.
-- Images are real app screenshots from `public/screenshots`. Decorative UI in the product-box illustration (website, admin panel, backend rows) is CSS-drawn.
+- The header is a **Liquid Glass** surface using the self-hosted `gentpan/liquidglass` module (`public/liquidglass/components.js` and `liquid-glass.js`, MIT). The module is loaded at runtime from `src/main.ts`; until it upgrades, the fallback CSS renders a frosted pill. Chromium gets real SVG displacement refraction through `backdrop-filter`; Safari and Firefox use the library's frosted-blur fallback over arbitrary DOM.
+- Home-page copy stays founder-facing: stack names, CI tools, language tags, and API vocabulary belong on `/product-engineer`.
+- Motion is CSS only: short load entrances, hover lift/zoom, press states, and a slow ticker on the home hero. Every page stylesheet includes a `prefers-reduced-motion: reduce` guard.
+- Mobile layout keeps the bento rhythm: inside tiles and build steps switch to compact two-column grids, stats become three columns, and proof cards stay horizontal (image left or right, copy beside). The fixed header wraps to two rows, and both pages add hero top padding to clear it.
+- Images are real app screenshots from `public/screenshots`, each with width, height, and alt attributes. Decorative UI in the product-box illustration is CSS-drawn.
 
 ## Testing
 
