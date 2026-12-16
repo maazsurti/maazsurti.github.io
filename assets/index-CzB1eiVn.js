@@ -23,8 +23,8 @@
     <div class="wrap hero-grid">
       <div class="hero-copy">
         <p class="status rise rise-1"><span class="dot" aria-hidden="true"></span>For founders building a new product</p>
-        <h1 id="hero-title" class="rise rise-2">One developer for the website, app, admin panel, and backend<span class="accent-dot">.</span></h1>
-        <p class="lede rise rise-3">I'm Maaz Surti, a full-stack product engineer. I build first releases for founders and take them live.</p>
+        <h1 id="hero-title" class="rise rise-2">Your first release should feel finished<span class="accent-dot">.</span></h1>
+        <p class="lede rise rise-3">I'm Maaz Surti, a full-stack product engineer. I build new products for founders and take them live.</p>
         <div class="hero-ctas rise rise-4">
           <a class="btn btn--primary" href="mailto:hello@maazsurti.com?subject=The%20First%20Release%20%E2%80%94%20founder%20build">Start your build</a>
           <a class="btn btn--ghost" href="#inside">Open the box <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M6 14l6 6 6-6"/></svg></a>
