@@ -1,5 +1,5 @@
 import { describe, it, expect, beforeEach } from 'vitest'
-import { matchRoute, navigate, pathForApp, startRouter, type Route } from '../src/router'
+import { matchRoute, navigate, startRouter, type Route } from '../src/router'
 
 beforeEach(() => {
   history.replaceState(null, '', '/')
@@ -11,25 +11,14 @@ describe('matchRoute', () => {
     expect(matchRoute('')).toEqual({ name: 'home' })
   })
 
-  it('extracts the app id from /apps/:id', () => {
-    expect(matchRoute('/apps/slate')).toEqual({ name: 'app', id: 'slate' })
-    expect(matchRoute('/apps/loopmarket/')).toEqual({ name: 'app', id: 'loopmarket' })
-  })
-
-  it('decodes an encoded app id', () => {
-    expect(matchRoute('/apps/a%20b')).toEqual({ name: 'app', id: 'a b' })
+  it('matches the reserve product-engineer route', () => {
+    expect(matchRoute('/product-engineer')).toEqual({ name: 'productEngineer' })
+    expect(matchRoute('/product-engineer/')).toEqual({ name: 'productEngineer' })
   })
 
   it('falls back to notFound for unknown paths', () => {
     expect(matchRoute('/nope')).toEqual({ name: 'notFound' })
-    expect(matchRoute('/apps/slate/deeper')).toEqual({ name: 'notFound' })
-  })
-})
-
-describe('pathForApp', () => {
-  it('builds the detail path', () => {
-    expect(pathForApp('wellnest')).toBe('/apps/wellnest')
-    expect(pathForApp('a b')).toBe('/apps/a%20b')
+    expect(matchRoute('/apps/slate')).toEqual({ name: 'notFound' })
   })
 })
 
@@ -47,10 +36,10 @@ describe('routing', () => {
     const stop = startRouter(route => seen.push(route))
     seen.length = 0
 
-    navigate('/apps/gatherly')
+    navigate('/product-engineer')
 
-    expect(location.pathname).toBe('/apps/gatherly')
-    expect(seen.at(-1)).toEqual({ name: 'app', id: 'gatherly' })
+    expect(location.pathname).toBe('/product-engineer')
+    expect(seen.at(-1)).toEqual({ name: 'productEngineer' })
     stop()
   })
 
@@ -69,29 +58,55 @@ describe('routing', () => {
     const seen: Route[] = []
     const stop = startRouter(route => seen.push(route))
 
-    history.pushState(null, '', '/apps/wellnest')
+    history.pushState(null, '', '/product-engineer')
     window.dispatchEvent(new PopStateEvent('popstate'))
 
-    expect(seen.at(-1)).toEqual({ name: 'app', id: 'wellnest' })
+    expect(seen.at(-1)).toEqual({ name: 'productEngineer' })
     stop()
   })
 
-  it('intercepts plain same-origin link clicks', () => {
+  it('intercepts plain same-origin page links', () => {
     const seen: Route[] = []
     const stop = startRouter(route => seen.push(route))
     seen.length = 0
 
     const link = document.createElement('a')
-    link.href = '/apps/slate'
-    link.textContent = 'Slate'
+    link.href = '/product-engineer'
+    link.textContent = 'The Product Engineer'
     document.body.appendChild(link)
 
     const event = new MouseEvent('click', { bubbles: true, cancelable: true, button: 0 })
     link.dispatchEvent(event)
 
     expect(event.defaultPrevented).toBe(true)
-    expect(location.pathname).toBe('/apps/slate')
-    expect(seen.at(-1)).toEqual({ name: 'app', id: 'slate' })
+    expect(location.pathname).toBe('/product-engineer')
+    expect(seen.at(-1)).toEqual({ name: 'productEngineer' })
+    stop()
+  })
+
+  it('leaves same-page hash links to the browser', () => {
+    const seen: Route[] = []
+    const stop = startRouter(route => seen.push(route))
+    seen.length = 0
+
+    const link = document.createElement('a')
+    link.href = '#receipts'
+    link.textContent = 'Receipts'
+    document.body.appendChild(link)
+
+    let routerPrevented = true
+    const observe = (event: MouseEvent) => {
+      routerPrevented = event.defaultPrevented
+      event.preventDefault()
+    }
+    window.addEventListener('click', observe)
+
+    const event = new MouseEvent('click', { bubbles: true, cancelable: true, button: 0 })
+    link.dispatchEvent(event)
+
+    window.removeEventListener('click', observe)
+    expect(routerPrevented).toBe(false)
+    expect(seen).toHaveLength(0)
     stop()
   })
 
@@ -101,7 +116,7 @@ describe('routing', () => {
     stop()
     seen.length = 0
 
-    navigate('/apps/slate')
+    navigate('/product-engineer')
 
     expect(seen).toHaveLength(0)
   })

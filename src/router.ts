@@ -1,6 +1,6 @@
 export type Route =
   | { name: 'home' }
-  | { name: 'app'; id: string }
+  | { name: 'productEngineer' }
   | { name: 'notFound' }
 
 export type RouteListener = (route: Route, path: string) => void
@@ -13,15 +13,8 @@ function normalizePath(pathname: string): string {
 export function matchRoute(pathname: string): Route {
   const path = normalizePath(pathname)
   if (path === '/') return { name: 'home' }
-
-  const match = /^\/apps\/([^/]+)$/.exec(path)
-  if (match) return { name: 'app', id: decodeURIComponent(match[1]) }
-
+  if (path === '/product-engineer') return { name: 'productEngineer' }
   return { name: 'notFound' }
-}
-
-export function pathForApp(id: string): string {
-  return `/apps/${encodeURIComponent(id)}`
 }
 
 let listener: RouteListener | null = null
@@ -53,7 +46,11 @@ function isInterceptable(event: MouseEvent, anchor: HTMLAnchorElement): boolean 
     return false
   }
 
-  return url.origin === location.origin
+  if (url.origin !== location.origin) return false
+  if (url.pathname === location.pathname && url.search === location.search && url.hash) {
+    return false
+  }
+  return true
 }
 
 /** Routes in-page link clicks through the history API and reports every route change. */

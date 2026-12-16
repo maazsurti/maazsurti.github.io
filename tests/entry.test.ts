@@ -1,33 +1,29 @@
-import { describe, it, expect, vi, afterEach } from 'vitest'
-
-afterEach(() => {
-  vi.useRealTimers()
-})
+import { describe, it, expect } from 'vitest'
 
 describe('app entry wiring', () => {
-  it('boots the homepage, navigates to a detail page, and handles unknown routes', async () => {
-    vi.useFakeTimers()
-
+  it('boots The First Release, opens the reserve offer, and handles unknown routes', async () => {
     const { navigate } = await import('../src/router')
     await import('../src/main')
 
-    expect(document.querySelector('#root h1')?.textContent).toContain('Maaz')
-    expect(document.querySelectorAll('a.card-link')).toHaveLength(7)
-    expect(document.querySelector('.loader')).not.toBeNull()
+    expect(document.title).toBe('The First Release — Maaz Surti')
+    expect(document.querySelector('#root h1')?.textContent?.trim()).toBe(
+      'One developer for the website, app, admin panel, and backend.'
+    )
+    expect(document.querySelector('a[href="/product-engineer"]')).not.toBeNull()
+    expect(document.querySelectorAll('nav [href^="#"]').length).toBeGreaterThan(0)
 
-    await vi.advanceTimersByTimeAsync(3000)
-    expect(document.documentElement.classList.contains('loaded')).toBe(true)
-    expect(document.querySelector('.loader')).toBeNull()
-
-    navigate('/apps/slate')
-    expect(document.title).toBe('Slate - Maaz Surti')
-    expect(document.querySelector('#root h1')?.textContent?.trim()).toBe('Slate')
-    expect(document.querySelectorAll('[data-shot]')).not.toHaveLength(0)
+    navigate('/product-engineer')
+    expect(document.title).toBe('The Product Engineer — Maaz Surti')
+    expect(document.querySelector('#root h1')?.textContent?.trim()).toBe(
+      'Your roadmap needs a product engineer.'
+    )
+    expect(document.querySelector('a[href="/"]')).not.toBeNull()
 
     navigate('/')
-    expect(document.querySelectorAll('a.card-link')).toHaveLength(7)
+    expect(document.querySelector('#root h1')?.textContent).toContain('One developer')
 
     navigate('/nope')
-    expect(document.body.textContent).toContain('App not found.')
+    expect(document.title).toBe('Page not found — Maaz Surti')
+    expect(document.body.textContent).toContain('This page is not here.')
   })
 })
