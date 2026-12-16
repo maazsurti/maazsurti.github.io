@@ -11,13 +11,13 @@ import '@fontsource/dm-mono/500.css'
 import './index.css'
 import { initAnalytics } from './analytics'
 import { mountHtml } from './dom'
-import { FIRST_RELEASE_TITLE, renderFirstRelease } from './pages/firstRelease'
+import { PRODUCT_BUILD_TITLE, renderProductBuild } from './pages/productBuild'
 import { NOT_FOUND_TITLE, renderNotFound } from './pages/notFound'
 import { PRODUCT_ENGINEER_TITLE, renderProductEngineer } from './pages/productEngineer'
 import { type Route, startRouter } from './router'
 
 const TITLES: Record<Route['name'], string> = {
-  home: FIRST_RELEASE_TITLE,
+  home: PRODUCT_BUILD_TITLE,
   productEngineer: PRODUCT_ENGINEER_TITLE,
   notFound: NOT_FOUND_TITLE,
 }
@@ -36,7 +36,7 @@ function render(route: Route): void {
   document.title = TITLES[route.name]
 
   if (route.name === 'home') {
-    mountHtml('#root', renderFirstRelease())
+    mountHtml('#root', renderProductBuild())
   } else if (route.name === 'productEngineer') {
     mountHtml('#root', renderProductEngineer())
   } else {
@@ -47,4 +47,12 @@ function render(route: Route): void {
 }
 
 startRouter(render)
+
+function loadLiquidGlass(): void {
+  if (typeof window === 'undefined' || typeof ResizeObserver === 'undefined') return
+  const modulePath = '/liquidglass/components.js'
+  void import(/* @vite-ignore */ modulePath).catch(() => {})
+}
+
+loadLiquidGlass()
 initAnalytics()

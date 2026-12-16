@@ -76,7 +76,7 @@ export function renderNotFound(): string {
         <p class="nf-kicker">404</p>
         <h1>This page is not here.</h1>
         <p>The link may have moved, or the page never existed. Head back to the work.</p>
-        <a class="back" href="/">Back to The First Release</a>
+        <a class="back" href="/">Back to The Product Build</a>
       </div>
     </main>`
 }
