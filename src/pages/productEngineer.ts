@@ -24,9 +24,9 @@ const body = `
     <div class="wrap hero-in">
       <div class="rise">
         <p class="eyebrow"><span class="pill"><span class="dot" aria-hidden="true"></span>Open to product engineering roles</span></p>
-        <p class="hero-label">Full-Stack Product Engineer · Web · Mobile · Admin · Backend</p>
+        <p class="hero-label">Full-Stack Product Engineer · From scope to launch</p>
         <h1>Your roadmap needs a product engineer<span class="accent-dot">.</span></h1>
-        <p class="hero-sub">I’m Maaz Surti, a full-stack product engineer. I take a feature from data model and API through the interface and release, then stay for the next one. <strong>15+ production apps. 8+ App Store releases.</strong></p>
+        <p class="hero-sub">I’m Maaz Surti, a full-stack product engineer. I take a feature from rough idea through the interface, the systems behind it, and release, then stay for the next one. <strong>15+ production apps. 8+ App Store releases.</strong></p>
         <div class="ctas">
           <a class="btn btn-white btn-arrow" href="mailto:hello@maazsurti.com?subject=Role%20brief%20%E2%80%94%20full-stack%20product%20engineer">Send a role brief</a>
           <a class="btn btn-ghostw" href="#receipts">See the receipts</a>
@@ -38,7 +38,7 @@ const body = `
         <div class="spec-head"><b>THE HIRE</b><span>SPEC 01</span></div>
         <dl style="margin:0">
           <div class="spec-row"><dt>ROLE</dt><dd>Full-Stack Product Engineer</dd></div>
-          <div class="spec-row"><dt>BUILDS</dt><dd>Website · Mobile app · Admin panel · Backend</dd></div>
+          <div class="spec-row"><dt>BUILDS</dt><dd>End-to-end product delivery</dd></div>
           <div class="spec-row"><dt>OWNS</dt><dd>Product architecture → build → launch</dd></div>
           <div class="spec-row"><dt>STACK</dt><dd>Web · iOS · React Native · Flutter · APIs</dd></div>
           <div class="spec-row"><dt>ENGAGEMENT</dt><dd>Full-time or contract</dd></div>
@@ -47,7 +47,7 @@ const body = `
         </dl>
         <div class="spec-shots">
           <figure><img src="/screenshots/swifthaul/1.jpg" alt="Onward logistics app booking flow on iPhone" width="322" height="696"><figcaption>ONWARD — LIVE</figcaption></figure>
-          <figure><img src="/screenshots/slate/1.jpg" alt="Slate accounting app interface" width="320" height="696"><figcaption>SLATE — LIVE DEMO</figcaption></figure>
+          <figure><img src="/screenshots/gatherly/2.jpg" alt="Plus One events app showing RSVP totals and a guest list" width="322" height="696"><figcaption>PLUS ONE — LIVE</figcaption></figure>
         </div>
         <div class="spec-foot"><span>15+ PRODUCTION APPS</span><span>8+ APP STORE RELEASES</span></div>
       </aside>
@@ -58,12 +58,12 @@ const body = `
     <div class="wrap">
       <p class="kicker">The role</p>
       <h2>A senior engineer for the whole path.</h2>
-      <p class="lede">Most product work is split across handoffs. I can take the data model, API, admin tools, and customer surface as one system, and I’m accountable for what reaches production.</p>
+      <p class="lede">Most product work is split across handoffs. I can take a feature from first sketch to production as one system, and I’m accountable for what reaches the people who use it.</p>
       <div class="role-grid">
         <article class="role-a">
           <p class="tag">Ownership</p>
           <h3>One person with the full picture.</h3>
-          <p>Website, mobile app, admin panel, and backend sit with one engineer. Decisions stay consistent across every surface, and there’s one person to ask when something needs to change.</p>
+          <p>Every layer of the product sits with one engineer, from what customers use to the systems behind it. Decisions stay consistent, and there’s one person to ask when something needs to change.</p>
         </article>
         <article class="role-dark">
           <p class="tag">Release system</p>
@@ -75,7 +75,7 @@ const body = `
         <article class="role-sm">
           <p class="tag">Range</p>
           <h3>Mobile depth, full-stack range.</h3>
-          <p>15+ production apps and 8+ App Store releases set my baseline. I bring the same standard to web flows, admin tools, APIs, and data.</p>
+          <p>15+ production apps and 8+ App Store releases set my baseline. I bring the same standard to whatever layer the product needs next.</p>
         </article>
         <article class="role-sm">
           <p class="tag">Markets</p>
@@ -138,7 +138,7 @@ const body = `
       <div class="spec-table" role="table" aria-label="Stack specifications">
         <div class="row"><div class="lab">Front end</div><div class="val">Web and mobile surfaces: SvelteKit, TypeScript, JavaScript, SwiftUI, UIKit, React Native, Flutter</div></div>
         <div class="row"><div class="lab">Back end</div><div class="val">APIs, data, and business logic — REST APIs, API integration</div></div>
-        <div class="row"><div class="lab">Surfaces</div><div class="val">Customer website, mobile app, admin panel, backend</div></div>
+        <div class="row"><div class="lab">Surfaces</div><div class="val">Customer-facing product, internal tools, and the systems behind them</div></div>
         <div class="row"><div class="lab">Release</div><div class="val">Fastlane, GitHub Actions, Xcode, Git, automated build pipelines</div></div>
         <div class="row"><div class="lab">Product</div><div class="val">Architecture, debugging, localization, release readiness, QA handoff</div></div>
         <div class="row"><div class="lab">Languages</div><div class="val">English + Arabic product flows</div></div>
@@ -155,9 +155,9 @@ const body = `
       <h2>Send the brief.</h2>
       <p class="lede">Three steps from a short brief to a signed start.</p>
       <div class="steps">
-        <article class="step"><div class="n">1</div><h3>Send the brief</h3><p>A short paragraph on the product, the surfaces involved, and the ownership you need. No deck required.</p></article>
+        <article class="step"><div class="n">1</div><h3>Send the brief</h3><p>A short paragraph on the product, what you need built, and the ownership you want. No deck required.</p></article>
         <article class="step"><div class="n">2</div><h3>Intro call</h3><p>We check fit, scope, and engagement: full-time or contract, remote or hybrid.</p></article>
-        <article class="step"><div class="n">3</div><h3>Plug in</h3><p>Agree ownership and start. One engineer takes the build from architecture and implementation through localization and launch.</p></article>
+        <article class="step"><div class="n">3</div><h3>Plug in</h3><p>Agree ownership and start. One engineer takes the build from architecture and implementation through launch.</p></article>
       </div>
       <p class="cred">CURRENTLY — <strong>Lead Mobile Developer, Raw Code Developers (2020–Now), Kuwait City / Remote</strong></p>
     </div>
@@ -167,7 +167,7 @@ const body = `
     <div class="wrap final-in">
       <p class="kicker" style="color:#D6FF4B">Next step</p>
       <h2>Need a senior engineer for the whole build?</h2>
-      <p>Send the role brief with the product context, the surfaces involved, and how you want to engage. I’ll reply with fit and a clear next step.</p>
+      <p>Send the role brief with the product context, what you need built, and how you want to engage. I’ll reply with fit and a clear next step.</p>
       <div class="ctas" style="margin-bottom:28px">
         <a class="btn btn-white btn-arrow" href="mailto:hello@maazsurti.com?subject=Role%20brief%20%E2%80%94%20full-stack%20product%20engineer">Send a role brief</a>
         <a class="mail-big" href="mailto:hello@maazsurti.com">hello@maazsurti.com</a>

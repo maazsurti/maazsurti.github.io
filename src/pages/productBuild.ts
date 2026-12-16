@@ -40,30 +40,8 @@ const body = `
         </p>
       </div>
 
-      <div class="stage rise rise-3" aria-label="The Product Build package: a website, mobile app, admin tools, and the system behind them arranged around the box">
+      <div class="stage rise rise-3" aria-label="The Product Build package with a real shipped app on a phone">
         <div class="stage-frame" aria-hidden="true"></div>
-
-        <div class="panel panel-web" aria-hidden="true">
-          <span class="panel-tag">Website</span>
-          <div class="web-bar"><span class="web-dot dot-a"></span><span class="web-dot dot-b"></span><span class="web-dot dot-c"></span><span class="web-url">your-product.com</span></div>
-          <div class="web-body">
-            <div class="web-h"></div>
-            <div class="web-h web-h2"></div>
-            <div class="web-line"></div>
-            <div class="web-line web-line-s"></div>
-            <div class="web-btn"></div>
-          </div>
-        </div>
-
-        <div class="panel panel-back" aria-hidden="true">
-          <span class="panel-tag tag-accent">Behind the scenes</span>
-          <div class="back-in">
-            <div class="code-line"><i class="c-accent" style="width:34%"></i><i style="width:48%"></i></div>
-            <div class="code-line"><i style="width:22%"></i><i class="c-accent" style="width:38%"></i><i class="c-soft" style="width:26%"></i></div>
-            <div class="code-line"><i style="width:55%"></i><i class="c-accent" style="width:28%"></i></div>
-            <div class="back-status"><span class="back-dot"></span>Everything in sync</div>
-          </div>
-        </div>
 
         <div class="box" aria-hidden="true">
           <div class="box-tape"></div>
@@ -81,17 +59,9 @@ const body = `
 
         <div class="phone">
           <div class="frame">
-            <img src="/screenshots/slate/1.jpg" alt="Slate mobile app quick-record screen listing grocery products with prices and stock status" width="320" height="696" fetchpriority="high">
+            <img src="/screenshots/gatherly/2.jpg" alt="Plus One events app showing RSVP totals, attendance counts, and a guest list" width="322" height="696" fetchpriority="high">
           </div>
         </div>
-        <div class="panel panel-admin" aria-hidden="true">
-          <span class="panel-tag">Admin tools</span>
-          <div class="adm-head"><span>Orders</span><span class="adm-live">Live</span></div>
-          <div class="adm-row"><span class="adm-bar" style="width:44%"></span><span class="adm-bar adm-bar-soft" style="width:24%"></span><span class="adm-status ok"></span></div>
-          <div class="adm-row"><span class="adm-bar" style="width:30%"></span><span class="adm-bar adm-bar-soft" style="width:36%"></span><span class="adm-status warn"></span></div>
-          <div class="adm-row"><span class="adm-bar" style="width:52%"></span><span class="adm-bar adm-bar-soft" style="width:18%"></span><span class="adm-status ok"></span></div>
-        </div>
-
       </div>
     </div>
   </section>
@@ -101,9 +71,9 @@ const body = `
       <div class="marquee-group">
         <span>One engineer, start to launch</span><i></i>
         <span>Your product, live</span><i></i>
-        <span>A website customers can use</span><i></i>
-        <span>An app they keep</span><i></i>
-        <span>Tools your team can run</span><i></i>
+        <span>Built around your business</span><i></i>
+        <span>Customers get what they came for</span><i></i>
+        <span>Your team gets tools that fit</span><i></i>
         <span>A first version that feels finished</span><i></i>
         <span>No handoff chain</span><i></i>
         <span>Scope agreed up front</span><i></i>
@@ -111,9 +81,9 @@ const body = `
       <div class="marquee-group">
         <span>One engineer, start to launch</span><i></i>
         <span>Your product, live</span><i></i>
-        <span>A website customers can use</span><i></i>
-        <span>An app they keep</span><i></i>
-        <span>Tools your team can run</span><i></i>
+        <span>Built around your business</span><i></i>
+        <span>Customers get what they came for</span><i></i>
+        <span>Your team gets tools that fit</span><i></i>
         <span>A first version that feels finished</span><i></i>
         <span>No handoff chain</span><i></i>
         <span>Scope agreed up front</span><i></i>
@@ -128,16 +98,16 @@ const body = `
           <p class="eyebrow">What you get</p>
           <h2 id="inside-title">What it actually takes to go live.</h2>
         </div>
-        <p class="sec-note">Five parts working as one. <strong>I write the scope down, you approve it, then I build against it.</strong></p>
+        <p class="sec-note">Not a fixed package. <strong>I scope what your product needs, you approve the plan, then I build against it.</strong></p>
       </div>
 
       <div class="inside-grid">
         <article class="tile-in t-website">
           <div class="tile-body">
-            <p class="tile-tag"><span class="sq" aria-hidden="true"></span>Website</p>
-            <h3>The customer website</h3>
-            <p>The front door and the flows behind it: marketing pages, sign-up, checkout, and the web tools your customers open in a browser.</p>
-            <p class="tile-spec">Public pages · Web flows<br>Built for customers</p>
+            <p class="tile-tag"><span class="sq" aria-hidden="true"></span>Customer experience</p>
+            <h3>The product customers meet</h3>
+            <p>Web, mobile, or both: the experience shaped around how your customers actually buy, book, or work with you.</p>
+            <p class="tile-spec">Web · Mobile · Both<br>Shaped around your customers</p>
           </div>
           <div class="mini-web" aria-hidden="true">
             <div class="web-bar"><span class="web-dot dot-a"></span><span class="web-dot dot-b"></span><span class="web-dot dot-c"></span><span class="web-url">your-product.com</span></div>
@@ -153,20 +123,20 @@ const body = `
 
         <article class="tile-in t-app">
           <div class="tile-body">
-            <p class="tile-tag"><span class="sq" aria-hidden="true"></span>Mobile app</p>
-            <h3>The mobile app</h3>
-            <p>A production iPhone app, or a cross-platform build where the product needs to reach both sides. Built for release, not for a demo.</p>
-            <p class="tile-spec">iPhone · Cross-platform<br>Ready for real customers</p>
+            <p class="tile-tag"><span class="sq" aria-hidden="true"></span>Mobile, if it fits</p>
+            <h3>A real app when mobile matters</h3>
+            <p>When an app makes the product better, I build a proper iPhone app, not a shrunk-down website. When it doesn’t, we leave it out.</p>
+            <p class="tile-spec">Optional, not assumed<br>Built for real use</p>
           </div>
           <div class="mini-phone" aria-hidden="true">
-            <div class="frame"><img src="/screenshots/slate/1.jpg" alt="" width="320" height="696" loading="lazy"></div>
+            <div class="frame"><img src="/screenshots/gatherly/2.jpg" alt="" width="322" height="696" loading="lazy"></div>
           </div>
         </article>
 
         <article class="tile-in t-admin">
-          <p class="tile-tag"><span class="sq" aria-hidden="true"></span>Admin panel</p>
-          <h3>The admin panel</h3>
-          <p>A back office shaped around how your team really works: orders, users, stock, content, and support, without forcing your operations into someone else’s template.</p>
+          <p class="tile-tag"><span class="sq" aria-hidden="true"></span>Team tools</p>
+          <h3>Tools your team runs on</h3>
+          <p>Dashboards, workflows, and internal tools shaped around how your business actually operates, not a generic template.</p>
           <div class="tile-vis" aria-hidden="true">
             <div class="adm-row" style="border-top:none;padding:6px 0"><span class="adm-bar" style="width:44%"></span><span class="adm-bar adm-bar-soft" style="width:24%"></span><span class="adm-status ok"></span></div>
             <div class="adm-row" style="padding:10px 0 2px"><span class="adm-bar" style="width:30%"></span><span class="adm-bar adm-bar-soft" style="width:36%"></span><span class="adm-status warn"></span></div>
@@ -177,7 +147,7 @@ const body = `
         <article class="tile-in t-backend">
           <p class="tile-tag"><span class="sq" aria-hidden="true"></span>Behind the scenes</p>
           <h3>The system behind it</h3>
-          <p>The part customers never see, built so every order, customer, payment, and edit shows up in the right place across the website, app, and admin tools.</p>
+          <p>The part customers never see, built so every order, customer, payment, and edit shows up in the right place across every part of the product.</p>
           <div class="tile-vis" aria-hidden="true">
             <div class="code-line" style="margin-top:0"><i class="c-accent" style="width:34%"></i><i style="width:48%"></i></div>
             <div class="code-line"><i style="width:22%"></i><i class="c-accent" style="width:38%"></i><i class="c-soft" style="width:26%"></i></div>
@@ -188,14 +158,14 @@ const body = `
 
         <article class="tile-in t-launch">
           <p class="tile-tag"><span class="sq" aria-hidden="true"></span>Launch + handover</p>
-          <h3>The launch and handover</h3>
-          <p>We take the product live, submit it where customers find it, and hand over the keys with clear notes your team can actually use.</p>
+          <h3>A launch you can run with</h3>
+          <p>We test it, ship it, and hand over the keys: the product, the accounts, and plain-English notes your team can actually use.</p>
           <div class="tile-vis" aria-hidden="true">
             <div class="pipe-row">
               <span class="pipe-chip">Ready</span><span class="pipe-arr">→</span><span class="pipe-chip">Live</span><span class="pipe-arr">→</span><span class="pipe-chip">Yours</span>
             </div>
           </div>
-          <p class="tile-spec">Launch · Store submission<br>Handover · Clear notes</p>
+          <p class="tile-spec">Tested · Live<br>Yours to run and grow</p>
         </article>
       </div>
     </div>
@@ -204,9 +174,9 @@ const body = `
   <section class="manifesto" aria-label="How the product fits together">
     <div class="wrap">
       <p class="eyebrow">How it fits together</p>
-      <p class="manifesto-text">Customers meet the <span class="txt-accent">website</span> and the <span class="txt-accent">app</span>. Your team lives in the <span class="txt-accent">admin tools</span>. All three stay in step because they run on the same <span class="txt-accent">product foundation</span>.</p>
-      <p class="manifesto-kicker">That’s why I build them as one product, not four handoffs.</p>
-      <p class="manifesto-foot"><span>Shared data</span><span>One release path</span><span>One accountable engineer</span></p>
+      <p class="manifesto-text">What <span class="txt-accent">customers use</span>. What your <span class="txt-accent">team runs</span>. What sits <span class="txt-accent">behind both</span>. They should feel like one product, not separate pieces.</p>
+      <p class="manifesto-kicker">That’s why I build the whole thing, not a chain of handoffs.</p>
+      <p class="manifesto-foot"><span>Shared foundation</span><span>One release path</span><span>One accountable engineer</span></p>
     </div>
   </section>
 
@@ -217,7 +187,7 @@ const body = `
           <p class="eyebrow">How the build runs</p>
           <h2 id="how-title">Four stages. No black box.</h2>
         </div>
-        <p class="sec-note">You always know what is being built now and what comes next. <strong>Scope is agreed before a line of code is written.</strong></p>
+        <p class="sec-note">You always know what is being built now and what comes next. <strong>Scope is agreed before any code is written.</strong></p>
       </div>
 
       <div class="steps-grid">
@@ -231,13 +201,13 @@ const body = `
           <p class="step-n" aria-hidden="true">02</p>
           <h3><span class="sr-only">Step 2 — </span>Build the core first</h3>
           <p>We map the accounts, data, and central flow customers use, then build every screen around it so nothing contradicts anything else.</p>
-          <p class="step-spec">Core flows first<br>Screens built around them</p>
+          <p class="step-spec">Core flows first<br>Everything built around them</p>
         </article>
         <article class="step-tile">
           <p class="step-n" aria-hidden="true">03</p>
           <h3><span class="sr-only">Step 3 — </span>Make launch routine</h3>
-          <p>We test on real devices, get the wording right for your customers, and prepare everything store review needs before launch week.</p>
-          <p class="step-spec">Tested on devices<br>Ready for store review</p>
+          <p>We test the real paths, get the wording right for your customers, and prepare everything the launch needs before launch week.</p>
+          <p class="step-spec">Tested end to end<br>Ready for launch</p>
         </article>
         <article class="step-tile">
           <p class="step-n" aria-hidden="true">04</p>
@@ -356,7 +326,7 @@ const body = `
         </div>
         <div class="qa">
           <h3>Do you build more than the app?</h3>
-          <p>Yes. The customer website, the iPhone app, the tools your team works in, and the system behind them are all part of one engagement.</p>
+          <p>Yes. I can build the customer-facing product, the internal tools behind it, and the foundation that connects them. The mix follows what your product actually needs.</p>
         </div>
         <div class="qa">
           <h3>What do you need from me?</h3>
