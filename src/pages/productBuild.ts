@@ -40,7 +40,7 @@ const body = `
         </p>
       </div>
 
-      <div class="stage rise rise-3" aria-label="Launchsmith product box and phone mockup">
+      <div class="stage rise rise-3" aria-label="Scope, build, launch product box and phone mockup">
         <div class="stage-frame" aria-hidden="true"></div>
 
         <div class="box" aria-hidden="true">
@@ -48,8 +48,7 @@ const body = `
           <div class="box-band">The whole product, one build</div>
           <div class="box-face">
             <p class="box-kicker">A complete product, built by one engineer</p>
-            <p class="box-title">Launch<br>smith</p>
-            <p class="box-by"><span class="by-name">By Maaz Surti</span><span class="by-role">Full-stack product engineer</span></p>
+            <p class="box-title">Scope<br>build<br>launch</p>
             <div class="box-pills">
               <span class="pill pill-accent">15+ Production Apps</span>
               <span class="pill">8+ App Store Releases</span>

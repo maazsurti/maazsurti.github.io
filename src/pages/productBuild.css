@@ -74,9 +74,6 @@ h1 .accent-dot{color:var(--accent)}
 .box-face{flex:1;display:flex;flex-direction:column;padding:20px 24px 16px}
 .box-kicker{font-family:"DM Mono",monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--faint)}
 .box-title{font-family:"Gabarito",sans-serif;font-weight:900;font-size:clamp(28px,3.8vw,46px);line-height:.98;letter-spacing:-.01em;text-transform:uppercase;margin-top:12px}
-.box-by{margin-top:14px}
-.by-name{display:block;font-weight:600;font-size:15.5px}
-.by-role{display:block;margin-top:3px;font-family:"DM Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .box-pills{display:flex;flex-wrap:wrap;gap:9px;margin-top:auto;padding-top:20px}
 .pill{display:inline-flex;align-items:center;border:1px solid var(--line2);border-radius:999px;padding:8px 13px;font-family:"DM Mono",monospace;font-size:10px;font-weight:500;letter-spacing:.07em;text-transform:uppercase;background:#0B0C0E;color:var(--bone)}
 .pill-accent{background:var(--accent);color:var(--ink);border-color:var(--accent)}
