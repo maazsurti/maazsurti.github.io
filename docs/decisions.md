@@ -12,11 +12,11 @@ Why the current site is built the way it is.
 
 ## Whole-product Product Engineer positioning
 
-**Decision:** The role is **Full-Stack Product Engineer**. Maaz owns the customer website, mobile app, admin panel, backend, and launch.
+**Decision:** The role is **Full-Stack Product Engineer**. Maaz can own any layer a product needs: the customer-facing experience, the internal tools a team runs on, the foundation behind them, and launch.
 
 **Why:** The work spans the whole product. Positioning around ownership of the full build differentiates the offer from a mobile-only or front-end-only developer.
 
-**Consequences / constraints:** Keep the four surfaces visible in copy. Do not name specific backend technologies unless they are confirmed and added.
+**Consequences / constraints:** Scope is set per product, never sold as a fixed four-part package. Mobile is optional; web, internal tools, and backend are choices, not a template. Technical stack names belong on `/product-engineer`.
 
 ## On Device visual system
 

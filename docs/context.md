@@ -3,16 +3,16 @@
 Glossary for the portfolio site.
 
 ## The Product Build
-The productized build offer on the home page (`/`), sold to founders. One full-stack product engineer builds the customer website, mobile app, admin panel, and backend, then takes the product live. Product name appears as `The Product Build`.
+The productized build offer on the home page (`/`), sold to founders. One full-stack product engineer scopes and builds the product’s first version, choosing the layers the product actually needs: a customer-facing experience, internal tools, the foundation behind them, and launch. Product name appears as `The Product Build`.
 
 ## The Product Engineer
 The reserve offer on `/product-engineer`, sold to companies. A productized senior hire — Full-Stack Product Engineer — who owns the whole product from roadmap to launch.
 
 ## Full-Stack Product Engineer
-Maaz's role and title. Owns website, mobile app, admin panel, backend, and launch.
+Maaz’s role and title. Can own the product across whatever layers it needs: customer-facing experience, internal tools, the foundation behind them, and launch.
 
 ## Surfaces
-The four parts of a product named in both offers: customer website, mobile app, admin panel, backend.
+The layers a product may need: what customers use, the tools the team runs on, and the systems behind them. Not every product needs every layer; scope decides.
 
 ## Buyer
 Who an offer is written for. Founders own the home page; companies own the reserve page.
