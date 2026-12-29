@@ -198,7 +198,7 @@ const body = `
           <a href="https://github.com/maazsurti" target="_blank" rel="noopener">GitHub</a>
           <a href="https://linkedin.com/in/maazsurti" target="_blank" rel="noopener">LinkedIn</a>
           <a href="https://maazsurti.com/resume.pdf" target="_blank" rel="noopener">Resume</a>
-          <a href="/">Building a product? Meet Launchsmith →</a>
+          <a href="/launchsmith">Building a product? Meet Launchsmith →</a>
         </nav>
       </footer>
     </div>

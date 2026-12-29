@@ -1,6 +1,6 @@
 export type Route =
   | { name: 'home' }
-  | { name: 'productEngineer' }
+  | { name: 'launchsmith' }
   | { name: 'notFound' }
 
 export type RouteListener = (route: Route, path: string) => void
@@ -13,7 +13,7 @@ function normalizePath(pathname: string): string {
 export function matchRoute(pathname: string): Route {
   const path = normalizePath(pathname)
   if (path === '/') return { name: 'home' }
-  if (path === '/product-engineer') return { name: 'productEngineer' }
+  if (path === '/launchsmith') return { name: 'launchsmith' }
   return { name: 'notFound' }
 }
 

@@ -19,8 +19,8 @@ import { PRODUCT_ENGINEER_TITLE, renderProductEngineer } from './pages/productEn
 import { type Route, startRouter } from './router'
 
 const TITLES: Record<Route['name'], string> = {
-  home: LAUNCHSMITH_TITLE,
-  productEngineer: PRODUCT_ENGINEER_TITLE,
+  home: PRODUCT_ENGINEER_TITLE,
+  launchsmith: LAUNCHSMITH_TITLE,
   notFound: NOT_FOUND_TITLE,
 }
 
@@ -38,9 +38,9 @@ function render(route: Route): void {
   document.title = TITLES[route.name]
 
   if (route.name === 'home') {
-    mountHtml('#root', renderProductBuild())
-  } else if (route.name === 'productEngineer') {
     mountHtml('#root', renderProductEngineer())
+  } else if (route.name === 'launchsmith') {
+    mountHtml('#root', renderProductBuild())
   } else {
     mountHtml('#root', renderNotFound())
   }

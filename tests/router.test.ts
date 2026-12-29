@@ -11,9 +11,9 @@ describe('matchRoute', () => {
     expect(matchRoute('')).toEqual({ name: 'home' })
   })
 
-  it('matches the reserve product-engineer route', () => {
-    expect(matchRoute('/product-engineer')).toEqual({ name: 'productEngineer' })
-    expect(matchRoute('/product-engineer/')).toEqual({ name: 'productEngineer' })
+  it('matches the reserve launchsmith route', () => {
+    expect(matchRoute('/launchsmith')).toEqual({ name: 'launchsmith' })
+    expect(matchRoute('/launchsmith/')).toEqual({ name: 'launchsmith' })
   })
 
   it('falls back to notFound for unknown paths', () => {
@@ -36,10 +36,10 @@ describe('routing', () => {
     const stop = startRouter(route => seen.push(route))
     seen.length = 0
 
-    navigate('/product-engineer')
+    navigate('/launchsmith')
 
-    expect(location.pathname).toBe('/product-engineer')
-    expect(seen.at(-1)).toEqual({ name: 'productEngineer' })
+    expect(location.pathname).toBe('/launchsmith')
+    expect(seen.at(-1)).toEqual({ name: 'launchsmith' })
     stop()
   })
 
@@ -58,10 +58,10 @@ describe('routing', () => {
     const seen: Route[] = []
     const stop = startRouter(route => seen.push(route))
 
-    history.pushState(null, '', '/product-engineer')
+    history.pushState(null, '', '/launchsmith')
     window.dispatchEvent(new PopStateEvent('popstate'))
 
-    expect(seen.at(-1)).toEqual({ name: 'productEngineer' })
+    expect(seen.at(-1)).toEqual({ name: 'launchsmith' })
     stop()
   })
 
@@ -71,16 +71,16 @@ describe('routing', () => {
     seen.length = 0
 
     const link = document.createElement('a')
-    link.href = '/product-engineer'
-    link.textContent = 'The Product Engineer'
+    link.href = '/launchsmith'
+    link.textContent = 'Launchsmith'
     document.body.appendChild(link)
 
     const event = new MouseEvent('click', { bubbles: true, cancelable: true, button: 0 })
     link.dispatchEvent(event)
 
     expect(event.defaultPrevented).toBe(true)
-    expect(location.pathname).toBe('/product-engineer')
-    expect(seen.at(-1)).toEqual({ name: 'productEngineer' })
+    expect(location.pathname).toBe('/launchsmith')
+    expect(seen.at(-1)).toEqual({ name: 'launchsmith' })
     stop()
   })
 
@@ -116,7 +116,7 @@ describe('routing', () => {
     stop()
     seen.length = 0
 
-    navigate('/product-engineer')
+    navigate('/launchsmith')
 
     expect(seen).toHaveLength(0)
   })
