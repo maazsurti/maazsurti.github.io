@@ -5,9 +5,9 @@ export const PRODUCT_ENGINEER_TITLE = 'The Product Engineer — Maaz Surti'
 const body = `
 <header class="nav-shell">
   <lg-panel class="nav" radius="32" refraction="20" bezel="0.7" curvature="3" chroma="0.08" blur="1" specular="0.6" specular-width="1.6" light-angle="-90">
-    <a class="wordmark" href="#top" aria-label="The Product Engineer by Maaz Surti — back to top">
-      <span class="mark" aria-hidden="true">PE</span>
-      <span class="wm-text"><span class="wm-name">The Product Engineer</span><span class="wm-by">by Maaz Surti</span></span>
+    <a class="wordmark" href="#top" aria-label="Maaz Surti, Product Engineer — back to top">
+      <span class="mark" aria-hidden="true">MS</span>
+      <span class="wm-text"><span class="wm-name">Maaz Surti</span><span class="wm-by">Product Engineer</span></span>
     </a>
     <nav class="nav-links" aria-label="Primary">
       <a href="#role">The role</a>
@@ -44,31 +44,6 @@ const body = `
           <div class="spec-row"><dt>LOCATION</dt><dd>Remote or hybrid</dd></div>
           <div class="spec-row"><dt>STATUS</dt><dd><span class="ok">●</span> Open to new engagements</dd></div>
         </dl>
-        <div class="spec-shots">
-          <figure><svg viewBox="0 0 160 172" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-            <rect width="160" height="172" fill="#F1EEE6"/>
-            <rect x="14" y="16" width="42" height="8" rx="4" fill="#111308"/>
-            <rect x="14" y="38" width="132" height="58" rx="14" fill="#111308"/>
-            <rect x="28" y="52" width="46" height="7" rx="3.5" fill="#D6FF4B"/>
-            <rect x="28" y="68" width="80" height="10" rx="4" fill="#F1EEE6"/>
-            <rect x="14" y="108" width="62" height="46" rx="12" fill="#E1DCD0"/>
-            <rect x="84" y="108" width="62" height="46" rx="12" fill="#E1DCD0"/>
-            <rect x="26" y="122" width="24" height="24" rx="8" fill="#D6FF4B"/>
-            <rect x="96" y="122" width="24" height="24" rx="8" fill="#111308"/>
-          </svg><figcaption>CUSTOMER APP</figcaption></figure>
-          <figure><svg viewBox="0 0 160 172" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-            <rect width="160" height="172" fill="#15181C"/>
-            <rect x="14" y="16" width="44" height="7" rx="3.5" fill="#F3EFE6"/>
-            <rect x="14" y="36" width="132" height="42" rx="12" fill="#1F2328"/>
-            <rect x="26" y="48" width="34" height="8" rx="4" fill="#D6FF4B"/>
-            <rect x="26" y="62" width="70" height="6" rx="3" fill="#777368"/>
-            <rect x="18" y="116" width="18" height="40" rx="5" fill="#3A3E43"/>
-            <rect x="46" y="100" width="18" height="56" rx="5" fill="#D6FF4B"/>
-            <rect x="74" y="126" width="18" height="30" rx="5" fill="#3A3E43"/>
-            <rect x="102" y="92" width="18" height="64" rx="5" fill="#F3EFE6"/>
-            <rect x="130" y="108" width="12" height="48" rx="5" fill="#3A3E43"/>
-          </svg><figcaption>TEAM TOOLS</figcaption></figure>
-        </div>
         <div class="spec-foot"><span>15+ PRODUCTION APPS</span><span>8+ APP STORE RELEASES</span></div>
       </aside>
     </div>

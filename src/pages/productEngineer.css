@@ -54,12 +54,6 @@ h1 .accent-dot{color:var(--accent)}
 .spec-row dt{font-family:"DM Mono",monospace;font-size:11px;letter-spacing:.13em;color:var(--muted);font-weight:500}
 .spec-row dd{margin:0;font-weight:600}
 .spec-row dd .ok{color:var(--accent)}
-.spec-shots{display:grid;grid-template-columns:1fr 1fr;background:#000}
-.spec-shots figure{margin:0;overflow:hidden;position:relative}
-.spec-shots figure+figure{border-left:1px solid var(--line2)}
-.spec-shots svg{display:block;width:100%;height:172px}
-
-.spec-shots figcaption{position:absolute;left:12px;bottom:10px;background:var(--accent);color:var(--inkacc);font-family:"DM Mono",monospace;font-size:10px;letter-spacing:.1em;padding:4px 8px;border-radius:999px;font-weight:500}
 .spec-foot{padding:15px 24px;font-family:"DM Mono",monospace;font-size:11px;letter-spacing:.1em;color:var(--muted);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 section.block{padding:96px 0 0}
 .kicker{font-family:"DM Mono",monospace;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:500;margin:0 0 16px;display:flex;align-items:center;gap:12px}
@@ -170,11 +164,9 @@ footer nav a:hover{background:rgba(243,239,230,.07)}
  .ctas .btn{flex:1 1 140px;min-height:50px;padding:0 14px;font-size:15px}
  .spec{border-radius:22px}
  .spec-head{padding:15px 16px 11px}
- .spec-shots svg{height:112px}
  .spec-foot{padding:11px 16px;font-size:9px}
  .spec-row{grid-template-columns:86px 1fr;padding:10px 16px;font-size:13.5px}
  .spec-row dt{font-size:9px}
- .spec-shots figcaption{left:8px;bottom:8px;font-size:8.5px;padding:4px 7px}
  section.block{padding-top:50px}
  .lede{font-size:15px;line-height:1.5}
  .role-grid,.role-row2{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:24px}
