@@ -1,5 +1,5 @@
 import { describe, it, expect, beforeEach } from 'vitest'
-import { matchRoute, navigate, startRouter, type Route } from '../src/router'
+import { matchRoute, navigate, startRouter, staticRedirect, type Route } from '../src/router'
 
 beforeEach(() => {
   history.replaceState(null, '', '/')
@@ -16,9 +16,17 @@ describe('matchRoute', () => {
     expect(matchRoute('/launchsmith/')).toEqual({ name: 'launchsmith' })
   })
 
+  it('redirects legacy /product-engineer to home and /apps/slate to the static demo', () => {
+    expect(matchRoute('/product-engineer')).toEqual({ name: 'home' })
+    expect(matchRoute('/product-engineer/')).toEqual({ name: 'home' })
+    expect(staticRedirect('/apps/slate')).toBe('/slate/')
+    expect(staticRedirect('/apps/slate/')).toBe('/slate/')
+    expect(staticRedirect('/')).toBeNull()
+  })
+
   it('falls back to notFound for unknown paths', () => {
     expect(matchRoute('/nope')).toEqual({ name: 'notFound' })
-    expect(matchRoute('/apps/slate')).toEqual({ name: 'notFound' })
+    expect(matchRoute('/apps/unknown')).toEqual({ name: 'notFound' })
   })
 })
 

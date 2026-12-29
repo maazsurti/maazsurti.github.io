@@ -44,7 +44,11 @@ const body = `
           <div class="spec-row"><dt>LOCATION</dt><dd>Remote or hybrid</dd></div>
           <div class="spec-row"><dt>STATUS</dt><dd><span class="ok">●</span> Open to new engagements</dd></div>
         </dl>
-        <div class="spec-foot"><span>15+ PRODUCTION APPS</span><span>8+ APP STORE RELEASES</span></div>
+        <div class="spec-metrics" aria-label="Key numbers">
+          <div><b>15+</b><span>Production apps</span></div>
+          <div><b>8+</b><span>App Store releases</span></div>
+          <div><b>5 yrs</b><span>Mobile &amp; full-stack</span></div>
+        </div>
       </aside>
     </div>
   </section>

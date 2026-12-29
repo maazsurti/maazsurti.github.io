@@ -16,7 +16,7 @@ import { mountHtml } from './dom'
 import { LAUNCHSMITH_TITLE, renderProductBuild } from './pages/productBuild'
 import { NOT_FOUND_TITLE, renderNotFound } from './pages/notFound'
 import { PRODUCT_ENGINEER_TITLE, renderProductEngineer } from './pages/productEngineer'
-import { type Route, startRouter } from './router'
+import { type Route, startRouter, staticRedirect } from './router'
 
 const TITLES: Record<Route['name'], string> = {
   home: PRODUCT_ENGINEER_TITLE,
@@ -48,14 +48,18 @@ function render(route: Route): void {
   resetScroll()
 }
 
-startRouter(render)
-initBriefForm()
+const redirect = staticRedirect(location.pathname)
+if (redirect) {
+  location.replace(redirect)
+} else {
+  startRouter(render)
+  initBriefForm()
+  loadLiquidGlass()
+  initAnalytics()
+}
 
 function loadLiquidGlass(): void {
   if (typeof window === 'undefined' || typeof ResizeObserver === 'undefined') return
   const modulePath = '/liquidglass/components.js'
   void import(/* @vite-ignore */ modulePath).catch(() => {})
 }
-
-loadLiquidGlass()
-initAnalytics()

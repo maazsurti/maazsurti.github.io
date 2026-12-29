@@ -5,13 +5,26 @@ export type Route =
 
 export type RouteListener = (route: Route, path: string) => void
 
+const SPA_REDIRECTS: Record<string, string> = {
+  '/product-engineer': '/',
+}
+
+const STATIC_REDIRECTS: Record<string, string> = {
+  '/apps/slate': '/slate/',
+}
+
 function normalizePath(pathname: string): string {
   if (!pathname || pathname === '/') return '/'
   return pathname.replace(/\/+$/, '') || '/'
 }
 
+export function staticRedirect(pathname: string): string | null {
+  return STATIC_REDIRECTS[normalizePath(pathname)] ?? null
+}
+
 export function matchRoute(pathname: string): Route {
-  const path = normalizePath(pathname)
+  const raw = normalizePath(pathname)
+  const path = SPA_REDIRECTS[raw] ?? raw
   if (path === '/') return { name: 'home' }
   if (path === '/launchsmith') return { name: 'launchsmith' }
   return { name: 'notFound' }
@@ -20,6 +33,11 @@ export function matchRoute(pathname: string): Route {
 let listener: RouteListener | null = null
 
 function emit(): void {
+  const raw = normalizePath(location.pathname)
+  const target = SPA_REDIRECTS[raw]
+  if (target) {
+    history.replaceState(null, '', target + location.search + location.hash)
+  }
   listener?.(matchRoute(location.pathname), location.pathname)
 }
 
