@@ -1,3 +1,5 @@
+import { trackEvent } from './analytics'
+
 type Offer = 'launchsmith' | 'product-engineer'
 
 interface OfferCopy {
@@ -202,6 +204,13 @@ export function initBriefForm(): void {
     successTitle.textContent = copy.success
   }
 
+  function briefLocation(source: HTMLElement): string {
+    if (source.closest('header')) return 'nav'
+    if (source.closest('.hero')) return 'hero'
+    if (source.closest('.final')) return 'final'
+    return 'other'
+  }
+
   function open(next: Offer, source: HTMLElement): void {
     trigger = source
     configure(next)
@@ -215,6 +224,7 @@ export function initBriefForm(): void {
     previousOverflow = document.body.style.overflow
     document.body.style.overflow = 'hidden'
     field('name').focus()
+    trackEvent('brief_open', { offer: next, location: briefLocation(source) })
   }
 
   function close(): void {
@@ -307,6 +317,7 @@ export function initBriefForm(): void {
       firstInvalid ??= field('message')
     }
     if (firstInvalid) {
+      trackEvent('brief_error', { offer, reason: 'validation' })
       firstInvalid.focus()
       return
     }
@@ -350,7 +361,9 @@ export function initBriefForm(): void {
       form.hidden = true
       success.hidden = false
       successTitle.focus()
+      trackEvent('brief_submit', { offer, needs: needs.join(',') || 'none' })
     } catch (error) {
+      trackEvent('brief_error', { offer, reason: 'network' })
       formError.textContent =
         error instanceof Error ? error.message : 'Brief could not be sent. Try again.'
       formError.hidden = false
