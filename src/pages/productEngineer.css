@@ -175,13 +175,13 @@ footer nav a:hover{background:rgba(243,239,230,.07)}
  .spec-row dt{font-size:9px}
  section.block{padding-top:50px}
  .lede{font-size:15px;line-height:1.5}
- .role-grid,.role-row2{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:24px}
+ .role-grid,.role-row2{grid-template-columns:1fr;gap:10px;margin-top:24px}
  .role-row2{margin-top:10px}
- .role-a,.role-dark,.role-sm{padding:16px 13px;border-radius:20px}
- .tag{font-size:9px;letter-spacing:.05em}
- .role-a h3,.role-sm h3{font-size:18px;margin:7px 0 7px;line-height:1.1}
- .role-a p,.role-sm p,.role-dark p{font-size:13px;line-height:1.45}
- .role-dark .big{font-size:18px;margin:6px 0 8px;line-height:1.12}
+ .role-a,.role-dark,.role-sm{padding:20px 18px;border-radius:20px}
+ .tag{font-size:10px;letter-spacing:.08em}
+ .role-a h3,.role-sm h3{font-size:21px;margin:8px 0 8px;line-height:1.12}
+ .role-a p,.role-sm p,.role-dark p{font-size:14.5px;line-height:1.5}
+ .role-dark .big{font-size:22px;margin:8px 0 8px;line-height:1.12}
  .stats{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:24px;border-radius:20px}
  .stat{padding:14px 10px;border-left:1px solid var(--line);border-top:0}
  .stat:first-child{border-left:0}
