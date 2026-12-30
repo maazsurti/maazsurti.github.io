@@ -24,12 +24,11 @@ const body = `
     <div class="wrap hero-in">
       <div class="rise">
         <p class="eyebrow"><span class="pill"><span class="dot" aria-hidden="true"></span>Open to product engineering roles</span></p>
-        <p class="hero-label">From first scope to launch</p>
         <h1>Your roadmap needs a product engineer<span class="accent-dot">.</span></h1>
         <p class="hero-sub">I take your next feature or release from rough idea through the interface, the systems behind it, and launch, then stay for the next one. <strong>15+ production apps. 8+ App Store releases.</strong></p>
         <div class="ctas">
           <a class="btn btn-white btn-arrow" href="#brief" data-brief="product-engineer" aria-haspopup="dialog">Send a role brief</a>
-          <a class="btn btn-ghostw" href="#receipts">See the receipts</a>
+          <a class="btn btn-ghostw" href="#receipts">See the proof</a>
         </div>
         <p class="hero-meta">Full-time or contract · Remote or hybrid · Kuwait City</p>
       </div>

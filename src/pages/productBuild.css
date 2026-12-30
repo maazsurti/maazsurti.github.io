@@ -52,7 +52,7 @@ section{scroll-margin-top:118px}
 .btn svg{flex:none}
 
 /* Hero */
-.hero{padding:172px 0 80px}
+.hero{padding:144px 0 72px}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:center}
 .status{display:inline-flex;align-items:center;gap:10px;min-height:38px;padding:8px 17px 8px 13px;border:1px solid var(--line);border-radius:999px;background:var(--panel);font-family:"DM Mono",monospace;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--bone)}
 .status .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);flex:none}
@@ -61,7 +61,7 @@ h1 .accent-dot{color:var(--accent)}
 .lede{margin-top:26px;font-size:19px;line-height:1.6;color:var(--muted);max-width:52ch}
 .lede strong{color:var(--bone);font-weight:600}
 .hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
-.hero-proof{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px 26px;font-family:"DM Mono",monospace;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--faint)}
+.hero-proof{margin-top:30px;padding-top:20px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px 26px;font-family:"DM Mono",monospace;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--faint)}
 .hero-proof b{color:var(--bone);font-weight:500}
 
 /* Product package stage */
@@ -154,7 +154,7 @@ h1 .accent-dot{color:var(--accent)}
 .tile-tag{display:flex;align-items:center;gap:9px;font-family:"DM Mono",monospace;font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
 .tile-tag .sq{width:8px;height:8px;background:var(--accent);flex:none}
 .tile-in h3{font-family:"Gabarito",sans-serif;font-weight:800;font-size:27px;letter-spacing:-.01em;line-height:1.08;margin-top:14px}
-.tile-in p{font-size:16px;line-height:1.6;color:var(--muted);margin-top:10px}
+.tile-in p:not(.tile-tag):not(.tile-spec){font-size:16px;line-height:1.6;color:var(--muted);margin-top:10px}
 .tile-spec{margin-top:auto;padding-top:16px;font-family:"DM Mono",monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;line-height:1.8;color:var(--faint)}
 .tile-body{flex:1;display:flex;flex-direction:column}
 .mini-web{width:238px;flex:none;background:#0B0C0E;border:1px solid var(--line2);border-radius:16px;overflow:hidden;align-self:flex-start}
@@ -180,7 +180,7 @@ h1 .accent-dot{color:var(--accent)}
 .step-tile:hover{transform:translateY(-2px);border-color:var(--line2)}
 .step-n{font-family:"Gabarito",sans-serif;font-weight:900;font-size:52px;line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(243,239,230,.4)}
 .step-tile h3{font-family:"Gabarito",sans-serif;font-weight:800;font-size:24px;letter-spacing:-.01em;line-height:1.12;margin-top:18px}
-.step-tile p{font-size:15.5px;line-height:1.6;color:var(--muted);margin-top:10px;flex:1}
+.step-tile p:not(.step-n):not(.step-spec){font-size:15.5px;line-height:1.6;color:var(--muted);margin-top:10px;flex:1}
 .step-spec{margin-top:20px;padding-top:16px;border-top:1px solid var(--line);font-family:"DM Mono",monospace;font-size:11px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;line-height:1.8;color:var(--faint)}
 
 /* Receipts */
@@ -325,15 +325,14 @@ h1 .accent-dot{color:var(--accent)}
   .sec-head h2{font-size:32px;margin-top:12px}
   .sec-note{font-size:15px;line-height:1.5;padding-bottom:0}
 
-  .inside-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-  .t-website{grid-column:span 2;flex-direction:column;gap:0}
-  .t-app,.t-admin,.t-backend,.t-launch{grid-column:span 1}
-  .tile-in{padding:16px 12px 14px;border-radius:20px}
-  .tile-tag{font-size:9px;letter-spacing:.05em;gap:6px}
+  .inside-grid{grid-template-columns:1fr;gap:10px}
+  .t-website,.t-app,.t-admin,.t-backend,.t-launch{grid-column:span 1;flex-direction:column;gap:0}
+  .tile-in{padding:20px 18px 18px;border-radius:20px}
+  .tile-tag{font-size:10px;letter-spacing:.08em;gap:6px}
   .tile-tag .sq{width:6px;height:6px}
-  .tile-in h3{font-size:18px;line-height:1.1;margin-top:8px}
-  .tile-in p{font-size:13px;line-height:1.45;margin-top:7px}
-  .tile-spec{font-size:9px;letter-spacing:.03em;line-height:1.5;padding-top:10px;margin-top:12px}
+  .tile-in h3{font-size:21px;line-height:1.12;margin-top:8px}
+  .tile-in p:not(.tile-tag):not(.tile-spec){font-size:14.5px;line-height:1.5;margin-top:8px}
+  .tile-spec{font-size:10px;letter-spacing:.06em;line-height:1.5;padding-top:12px;margin-top:12px}
   .mini-web,.mini-phone,.tile-vis{display:none}
 
   .manifesto{padding:48px 0}
@@ -342,12 +341,12 @@ h1 .accent-dot{color:var(--accent)}
   .manifesto-kicker{font-size:20px;line-height:1.2;margin-top:16px}
   .manifesto-foot{margin-top:22px;padding-top:14px;font-size:9.5px;letter-spacing:.05em;gap:6px 14px}
 
-  .steps-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-  .step-tile{padding:16px 12px 14px;border-radius:20px}
+  .steps-grid{grid-template-columns:1fr;gap:10px}
+  .step-tile{padding:20px 18px 18px;border-radius:20px}
   .step-n{font-size:28px;-webkit-text-stroke:1px rgba(243,239,230,.4)}
-  .step-tile h3{font-size:18px;line-height:1.12;margin-top:10px}
-  .step-tile p{font-size:13px;line-height:1.45;margin-top:7px}
-  .step-spec{font-size:9px;letter-spacing:.03em;line-height:1.5;margin-top:10px;padding-top:9px}
+  .step-tile h3{font-size:21px;line-height:1.12;margin-top:10px}
+  .step-tile p:not(.step-n):not(.step-spec){font-size:14.5px;line-height:1.5;margin-top:8px}
+  .step-spec{font-size:10px;letter-spacing:.06em;line-height:1.5;margin-top:12px;padding-top:10px}
 
   .receipts-grid{gap:10px}
   .pc-slate,.pc-onward,.pc-bloom,.pc-plus{grid-column:span 12}

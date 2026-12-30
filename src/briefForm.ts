@@ -101,7 +101,7 @@ function markup(): string {
           </label>
         </div>
 
-        <p class="bf-privacy">We respect your privacy. Your info will not be sold to anyone.</p>
+        <p class="bf-privacy">Your details go straight to me and are never shared or sold.</p>
 
         <fieldset class="bf-toggles">
           <legend><span data-bf-legend>What does the build need?</span> <small>Pick any. Leave as is if you’re not sure.</small></legend>

@@ -445,7 +445,7 @@ export default {
     const email = textField(payload.email, 160)
     const message = textField(payload.message, 4000)
     if (!name || !email || !message) {
-      return fail('Name, email and requirements are required', 400, origin)
+      return fail('Name, email, and a short brief are required.', 400, origin)
     }
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
       return fail('Enter a valid email address', 400, origin)

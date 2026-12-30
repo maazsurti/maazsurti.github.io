@@ -67,9 +67,9 @@ h2{font-family:"Gabarito",sans-serif;font-weight:800;font-size:clamp(38px,4.4vw,
 .role-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:20px;margin-top:48px}
 .role-a{background:var(--panel);border:1px solid var(--line);border-radius:28px;padding:38px}
 .role-a h3,.role-sm h3{font-family:"Gabarito",sans-serif;font-weight:800;font-size:28px;line-height:1.08;margin:12px 0 12px;letter-spacing:-.01em}
-.role-a p,.role-sm p{margin:0;font-size:16.5px;color:var(--muted);max-width:54ch}
+.role-a p:not(.tag),.role-sm p:not(.tag){margin:0;font-size:16.5px;color:var(--muted);max-width:54ch}
 .role-dark{background:var(--bone);color:#141310;border-radius:28px;padding:38px}
-.role-dark p{margin:0;color:#3E3B33;font-size:16.5px}
+.role-dark p:not(.tag){margin:0;color:#3E3B33;font-size:16.5px}
 .role-dark .big{font-family:"Gabarito",sans-serif;font-weight:800;font-size:34px;color:#141310;line-height:1.05;margin:18px 0 10px;letter-spacing:-.01em}
 .role-sm{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:32px 36px}
 .role-row2{display:grid;grid-template-columns:.85fr 1.15fr;gap:20px;margin-top:20px}
@@ -89,7 +89,7 @@ h2{font-family:"Gabarito",sans-serif;font-weight:800;font-size:clamp(38px,4.4vw,
 .case:hover .case-img img{transform:scale(1.02)}
 .case-body{padding:26px 28px 28px}
 .case-body h3{font-family:"Gabarito",sans-serif;font-weight:800;font-size:29px;margin:10px 0 8px;letter-spacing:-.01em;line-height:1.05}
-.case-body p{margin:0 0 16px;color:var(--muted);font-size:15.5px}
+.case-body p:not(.meta){margin:0 0 16px;color:var(--muted);font-size:15.5px}
 .meta{font-family:"DM Mono",monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:500}
 .case-link{font-weight:700;font-size:14.5px;color:var(--accent);text-decoration:none}
 .case-link::after{content:" \2192"}
@@ -180,7 +180,7 @@ footer nav a:hover{background:rgba(243,239,230,.07)}
  .role-a,.role-dark,.role-sm{padding:20px 18px;border-radius:20px}
  .tag{font-size:10px;letter-spacing:.08em}
  .role-a h3,.role-sm h3{font-size:21px;margin:8px 0 8px;line-height:1.12}
- .role-a p,.role-sm p,.role-dark p{font-size:14.5px;line-height:1.5}
+ .role-a p:not(.tag),.role-sm p:not(.tag),.role-dark p:not(.tag){font-size:14.5px;line-height:1.5}
  .role-dark .big{font-size:22px;margin:8px 0 8px;line-height:1.12}
  .stats{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:24px;border-radius:20px}
  .stat{padding:14px 10px;border-left:1px solid var(--line);border-top:0}
@@ -196,7 +196,7 @@ footer nav a:hover{background:rgba(243,239,230,.07)}
  .case-body{padding:12px 12px 12px}
  .meta{font-size:8.5px;letter-spacing:.02em;line-height:1.4}
  .case-body h3{font-size:20px;margin:4px 0 4px}
- .case-body p{font-size:13px;line-height:1.42;margin:0 0 6px}
+ .case-body p:not(.meta){font-size:13px;line-height:1.42;margin:0 0 6px}
  .case-link{font-size:12px;white-space:nowrap}
  .more-row{grid-template-columns:1fr;gap:8px;margin-top:10px}
  .more-item{min-height:64px;padding:10px 12px;gap:12px;border-radius:16px}
