@@ -45,7 +45,7 @@ The site is productized, not a resume. `/` is **The Product Engineer**, a full-s
 - Do not sell the work as a fixed four-part package. Website, mobile app, admin panel, and backend are options scoped to what the product needs; mobile is framed as optional.
 - Real app screenshots belong only in the proof/case-study sections. The header, hero, and the section directly below the hero use device mockups with inline SVG mock UI instead. Do not put app screenshots in those top regions.
 - Device mock corner radii are concentric: inner frame radius = outer radius − padding − border. Hero phone: outer 28px, padding 9px, frame 18px (mobile: 20 / 6 / 13). Tile phone: 14 / 5 / 8. Hover lifts the whole device; never scale only its screen.
-- Keep the mobile bento: inside tiles, build steps, and stats use compact two-column grids at phone width; proof cards stay horizontal image-and-copy cards. Do not collapse the page into a single narrow stack.
+- On mobile, role cards, inside tiles, and build steps stack as single-column rows (`1fr`) for readability; stats stay in compact three-column rows and proof cards stay horizontal image-and-copy cards.
 - One primary buyer per page. The home page sells The Product Engineer to hiring teams and employers; the footer is the only doorway to Launchsmith. Keep it that way unless positioning changes.
 - Every animation must degrade under `prefers-reduced-motion: reduce`. Content is visible at load; entrance animations finish quickly and never gate content.
 - The fixed header overlaps page content unless the hero clears it: home hero and Product Engineer `.hero-in` both need top padding for the wrapped mobile header (about 160px at 390px).
