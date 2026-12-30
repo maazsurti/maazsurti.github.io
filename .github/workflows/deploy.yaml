@@ -57,13 +57,17 @@ jobs:
       - name: Install dependencies
         run: npm install
 
-      - name: Deploy brief-form Worker
+      - name: Deploy Worker and Cloudflare Pages
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          VITE_UMAMI_WEBSITE_ID: ${{ secrets.UMAMI_WEBSITE_ID }}
+          VITE_UMAMI_SCRIPT_HOST: ${{ vars.UMAMI_SCRIPT_HOST }}
         run: |
           if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
-            echo "CLOUDFLARE_API_TOKEN is not set; skipping Worker deploy."
+            echo "CLOUDFLARE_API_TOKEN is not set; skipping Cloudflare deploy."
             exit 0
           fi
           npm run worker:deploy
+          npm run build
+          npx wrangler pages deploy dist --project-name=maazsurti-portfolio --branch=main
