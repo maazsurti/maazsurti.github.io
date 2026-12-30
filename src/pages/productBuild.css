@@ -289,7 +289,7 @@ h1 .accent-dot{color:var(--accent)}
   .status{font-size:10px;min-height:34px;padding:7px 12px 7px 10px}
   .lede{font-size:16.5px;margin-top:16px;line-height:1.5}
   .hero-ctas{margin-top:22px;gap:10px}
-  .hero-ctas .btn{flex:1 1 140px;min-height:50px;padding:0 16px;font-size:15px}
+  .hero-ctas .btn{flex:1 1 180px;min-height:50px;padding:0 18px;font-size:15px;white-space:nowrap}
   .hero-proof{margin-top:26px;padding-top:16px;gap:6px 16px;font-size:10.5px}
   .stage{aspect-ratio:1/1;max-width:332px;margin-top:0}
   .stage-frame{left:2%;bottom:2%;width:68%}
@@ -328,11 +328,11 @@ h1 .accent-dot{color:var(--accent)}
   .inside-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
   .t-website{grid-column:span 2;flex-direction:column;gap:0}
   .t-app,.t-admin,.t-backend,.t-launch{grid-column:span 1}
-  .tile-in{padding:18px 14px 16px;border-radius:20px}
+  .tile-in{padding:16px 12px 14px;border-radius:20px}
   .tile-tag{font-size:9px;letter-spacing:.05em;gap:6px}
   .tile-tag .sq{width:6px;height:6px}
-  .tile-in h3{font-size:20px;line-height:1.08;margin-top:8px}
-  .tile-in p{font-size:13.5px;line-height:1.45;margin-top:7px}
+  .tile-in h3{font-size:18px;line-height:1.1;margin-top:8px}
+  .tile-in p{font-size:13px;line-height:1.45;margin-top:7px}
   .tile-spec{font-size:9px;letter-spacing:.03em;line-height:1.5;padding-top:10px;margin-top:12px}
   .mini-web,.mini-phone,.tile-vis{display:none}
 
@@ -343,10 +343,10 @@ h1 .accent-dot{color:var(--accent)}
   .manifesto-foot{margin-top:22px;padding-top:14px;font-size:9.5px;letter-spacing:.05em;gap:6px 14px}
 
   .steps-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-  .step-tile{padding:18px 14px 16px;border-radius:20px}
+  .step-tile{padding:16px 12px 14px;border-radius:20px}
   .step-n{font-size:28px;-webkit-text-stroke:1px rgba(243,239,230,.4)}
-  .step-tile h3{font-size:19px;line-height:1.1;margin-top:10px}
-  .step-tile p{font-size:13.5px;line-height:1.45;margin-top:7px}
+  .step-tile h3{font-size:18px;line-height:1.12;margin-top:10px}
+  .step-tile p{font-size:13px;line-height:1.45;margin-top:7px}
   .step-spec{font-size:9px;letter-spacing:.03em;line-height:1.5;margin-top:10px;padding-top:9px}
 
   .receipts-grid{gap:10px}
@@ -358,13 +358,13 @@ h1 .accent-dot{color:var(--accent)}
   .pc-body{width:64%;padding:18px 14px 14px}
   .pc-media-left ~ .pc-body{margin-left:auto}
   .pc-media-right ~ .pc-body{margin-right:auto}
-  .tile__arrow{width:30px;height:30px;top:10px;right:10px;font-size:13px}
-  .rc-meta{font-size:8.5px;letter-spacing:.03em;padding-right:30px;line-height:1.4}
+  .tile__arrow{display:none}
+  .rc-meta{font-size:8.5px;letter-spacing:.03em;padding-right:0;line-height:1.4}
   .pc-body h3{font-size:22px;margin-top:6px}
-  .rc-impact{font-size:13.5px;line-height:1.45;margin-top:7px}
+  .rc-impact{font-size:13px;line-height:1.45;margin-top:7px}
   .rc-chips{gap:4px;margin-top:9px}
   .rc-chip{font-size:8px;padding:4px 7px;letter-spacing:.02em}
-  .rc-link{min-height:44px;padding-top:10px;font-size:13px;text-underline-offset:3px}
+  .rc-link{min-height:44px;padding-top:10px;font-size:12px;text-underline-offset:3px;white-space:nowrap}
 
   .ship-row{gap:18px;margin-top:0}
   .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}

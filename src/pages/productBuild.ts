@@ -301,7 +301,7 @@ const body = `
       <div class="receipts-grid">
         <article class="proof-card pc-slate">
           <div class="pc-media pc-media-left">
-            <img src="/screenshots/slate/2.jpg" alt="Slate transactions screen showing today's sales item by item" width="320" height="696" loading="lazy">
+            <img src="/screenshots/slate/2.jpg" alt="Slate transactions screen showing today's sales item by item" width="320" height="696">
           </div>
           <span class="tile__arrow" aria-hidden="true">↗</span>
           <div class="pc-body">
@@ -314,7 +314,7 @@ const body = `
 
         <article class="proof-card pc-onward">
           <div class="pc-media pc-media-right">
-            <img class="img-promo" src="/screenshots/swifthaul/3.jpg" alt="Onward tracking screen showing a live delivery moving on a city map" width="322" height="696" loading="lazy">
+            <img class="img-promo" src="/screenshots/swifthaul/3.jpg" alt="Onward tracking screen showing a live delivery moving on a city map" width="322" height="696">
           </div>
           <span class="tile__arrow" aria-hidden="true">↗</span>
           <div class="pc-body">
@@ -327,7 +327,7 @@ const body = `
 
         <article class="proof-card pc-bloom">
           <div class="pc-media pc-media-left">
-            <img src="/screenshots/loopmarket/3.jpg" alt="Second Bloom search and category filter screen for the marketplace" width="320" height="696" loading="lazy">
+            <img src="/screenshots/loopmarket/3.jpg" alt="Second Bloom search and category filter screen for the marketplace" width="320" height="696">
           </div>
           <span class="tile__arrow" aria-hidden="true">↗</span>
           <div class="pc-body">
@@ -340,7 +340,7 @@ const body = `
 
         <article class="proof-card pc-plus">
           <div class="pc-media pc-media-right">
-            <img src="/screenshots/gatherly/2.jpg" alt="Plus One event detail screen with guest attendance counts and a contact list" width="322" height="696" loading="lazy">
+            <img src="/screenshots/gatherly/2.jpg" alt="Plus One event detail screen with guest attendance counts and a contact list" width="322" height="696">
           </div>
           <span class="tile__arrow" aria-hidden="true">↗</span>
           <div class="pc-body">

@@ -165,23 +165,23 @@ footer nav a:hover{background:rgba(243,239,230,.07)}
  .hero-sub{font-size:16px;line-height:1.5;margin-bottom:22px}
  .hero-meta{font-size:10px;margin-top:20px;padding-top:14px}
  .ctas{gap:10px}
- .ctas .btn{flex:1 1 140px;min-height:50px;padding:0 14px;font-size:15px}
+ .ctas .btn{flex:1 1 200px;min-height:50px;padding:0 18px;font-size:15px;white-space:nowrap}
  .spec{border-radius:22px}
  .spec-head{padding:15px 16px 11px}
  .spec-metrics>div{padding:13px 12px}
  .spec-metrics b{font-size:21px}
  .spec-metrics span{font-size:8px;letter-spacing:.03em;margin-top:4px;line-height:1.3}
- .spec-row{grid-template-columns:86px 1fr;padding:10px 16px;font-size:13.5px}
+ .spec-row{grid-template-columns:78px minmax(0,1fr);gap:10px;padding:10px 14px;font-size:13.5px}
  .spec-row dt{font-size:9px}
  section.block{padding-top:50px}
  .lede{font-size:15px;line-height:1.5}
  .role-grid,.role-row2{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:24px}
  .role-row2{margin-top:10px}
- .role-a,.role-dark,.role-sm{padding:18px 14px;border-radius:20px}
+ .role-a,.role-dark,.role-sm{padding:16px 13px;border-radius:20px}
  .tag{font-size:9px;letter-spacing:.05em}
- .role-a h3,.role-sm h3{font-size:19px;margin:7px 0 7px;line-height:1.08}
+ .role-a h3,.role-sm h3{font-size:18px;margin:7px 0 7px;line-height:1.1}
  .role-a p,.role-sm p,.role-dark p{font-size:13px;line-height:1.45}
- .role-dark .big{font-size:20px;margin:6px 0 8px;line-height:1.1}
+ .role-dark .big{font-size:18px;margin:6px 0 8px;line-height:1.12}
  .stats{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:24px;border-radius:20px}
  .stat{padding:14px 10px;border-left:1px solid var(--line);border-top:0}
  .stat:first-child{border-left:0}
@@ -197,7 +197,7 @@ footer nav a:hover{background:rgba(243,239,230,.07)}
  .meta{font-size:8.5px;letter-spacing:.02em;line-height:1.4}
  .case-body h3{font-size:20px;margin:4px 0 4px}
  .case-body p{font-size:13px;line-height:1.42;margin:0 0 6px}
- .case-link{font-size:12px}
+ .case-link{font-size:12px;white-space:nowrap}
  .more-row{grid-template-columns:1fr;gap:8px;margin-top:10px}
  .more-item{min-height:64px;padding:10px 12px;gap:12px;border-radius:16px}
  .more-item img{width:38px;height:48px;border-radius:8px}
@@ -224,7 +224,9 @@ footer nav a:hover{background:rgba(243,239,230,.07)}
  .final h2{font-size:32px}
  .final p{font-size:15px;line-height:1.5;margin-bottom:22px}
  .final .mail-big{font-size:16px}
- .final .ctas{gap:10px}
+ .final .ctas{flex-direction:column;align-items:stretch;gap:10px}
+ .final .ctas .btn{flex:none;width:100%}
+ .final .ctas .mail-big{justify-content:center}
  footer{margin-top:30px;padding:18px 0 4px;gap:8px 16px}
  footer .f-id{font-size:12px}
  footer nav{gap:2px;margin-left:0;width:100%}
